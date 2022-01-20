@@ -1,0 +1,12 @@
+// Tailwind
+@import "tailwind";
+
+// Reset
+@import "reset";
+
+// Fonts
+@import "fonts";
+
+@layer components {
+    @import "layouts/_root.scss";
+}
