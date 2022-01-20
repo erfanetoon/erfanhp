@@ -10,6 +10,7 @@ import {
 import { IoMailOutline } from "react-icons/io5";
 import { GoLocation } from "react-icons/go";
 import Modal from "@components/public/modal";
+import { BiDownload } from "react-icons/bi";
 
 const Sidebar = () => {
     const [isOpenDownloadResume, setIsOpenDownloadResume] = useState(false);
@@ -95,11 +96,12 @@ const Sidebar = () => {
                     </a>
                 </li>
             </ul>
-            <div>
+            <div className="modal">
                 <button
-                    className="bg-primary hover:bg-primary-dark transition-all duration-300 w-full rounded-xl px-6 py-2 text-white hover:shadow-md"
+                    className="bg-primary hover:bg-primary-dark transition-all duration-300 rounded-xl px-6 py-3 text-white hover:shadow-md flex items-center justify-center w-full"
                     onClick={() => setIsOpenDownloadResume(true)}
                 >
+                    <BiDownload className="text-2xl ml-2" />
                     دانلود رزومه
                 </button>
             </div>
@@ -107,10 +109,25 @@ const Sidebar = () => {
             <Modal
                 isOpen={isOpenDownloadResume}
                 size="sm"
-                label="دانلود رزومه به زبان"
+                label="دانلود رزومه"
                 onClose={() => setIsOpenDownloadResume(false)}
             >
-                confifrmation modal
+                <div className="grid grid-cols-2 gap-4">
+                    <div className="col-span-2 sm:col-span-1">
+                        <div className="p-4">
+                            <button className="bg-white text-primary border-2 border-primary w-full py-4 px-8 hover:bg-primary hover:shadow-md transition-all duration-300 hover:text-white rounded-full">
+                                رزومه فارسی
+                            </button>
+                        </div>
+                    </div>
+                    <div className="col-span-2 sm:col-span-1">
+                        <div className="p-4">
+                            <button className="bg-white text-primary border-2 border-primary w-full py-4 px-8 hover:bg-primary hover:shadow-md transition-all duration-300 hover:text-white rounded-full">
+                                رزومه انگلیسی
+                            </button>
+                        </div>
+                    </div>
+                </div>
             </Modal>
         </div>
     );

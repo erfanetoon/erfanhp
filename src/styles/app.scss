@@ -7,7 +7,7 @@
 // Fonts
 @import "fonts";
 
-@layer components {
-    @import "layouts/root";
-    @import "components/public/modal";
-}
+// Public
+@import "public/scrolls";
+
+// Components

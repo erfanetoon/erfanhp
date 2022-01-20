@@ -18,10 +18,12 @@ const RootLayout: FC<Props> = ({ children }) => {
                         </header>
                         <main className="bg-white shadow-sm rounded-3xl rounded-tl-none overflow-hidden">
                             <div className="grid gap-2 grid-cols-12">
-                                <div className="col-span-3">
+                                <div className="col-span-12 md:col-span-4 xl:col-span-3">
                                     <Sidebar />
                                 </div>
-                                <div className="col-span-9">fdsafdadfsas</div>
+                                <div className="col-span-12 md:col-span-8 xl:col-span-9">
+                                    fdsafdadfsas
+                                </div>
                             </div>
                         </main>
 

@@ -15,8 +15,8 @@ const Modal: FC<Props> = ({
     children,
     isOpen,
     size = "base",
-    label,
-    className,
+    label = "",
+    className = "",
     onClose,
 }) => {
     const sizeClass = {
@@ -29,24 +29,35 @@ const Modal: FC<Props> = ({
         <ReactModal
             isOpen={isOpen}
             onRequestClose={onClose}
+            ariaHideApp={false}
+            overlayClassName="fixed inset-0 bg-gray-900 bg-opacity-20 overflow-auto scroll-1 min-h-screen"
+            overlayElement={(props, contentElement) => (
+                <div {...props} onClick={onClose}>
+                    {contentElement}
+                </div>
+            )}
             className={
-                "h-full w-full flex items-center justify-center " + className
+                "w-full flex items-center justify-center h-max min-h-full " +
+                className
             }
-            shouldCloseOnOverlayClick
-            overlayClassName="fixed inset-0 bg-gray-900 bg-opacity-20"
         >
-            <div className={`w-full p-4 ${sizeClass[size]}`}>
-                <div className="bg-white shadow-md rounded-3xl p-6 relative">
-                    {label && (
-                        <div className="border-b border-gray-200 font-bold text-lg pb-2 text-gray-700 mb-4">
-                            {label}
-                        </div>
-                    )}
-                    <IoClose
-                        className="text-2xl hover:text-red-700 transition-all duration-300 absolute left-3 top-3 cursor-pointer"
-                        onClick={(e) => onClose(e)}
-                    />
-                    {children}
+            <div
+                className={`w-full p-4 ${sizeClass[size]} modal h-max`}
+                onClick={(e) => e.stopPropagation()}
+            >
+                <div className="modal__wrapper">
+                    <div className="bg-white shadow-md rounded-3xl p-6 relative">
+                        {label && (
+                            <div className="border-b border-gray-200 font-bold text-lg pb-2 text-gray-700 mb-4">
+                                {label}
+                            </div>
+                        )}
+                        <IoClose
+                            className="text-2xl hover:text-red-700 transition-all duration-300 absolute left-3 top-3 cursor-pointer"
+                            onClick={(e) => onClose(e)}
+                        />
+                        <section className="modal__content">{children}</section>
+                    </div>
                 </div>
             </div>
         </ReactModal>

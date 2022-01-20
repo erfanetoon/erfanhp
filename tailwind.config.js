@@ -2,7 +2,6 @@ const colors = require("tailwindcss/colors");
 const customColors = require("./colors");
 
 module.exports = {
-    mode: process.env.NODE_ENV === "development" ? "jit" : "",
     purge: ["./src/**/*.{ts,tsx}"],
     content: ["./public/index.html", "./src/**/*.{html, js, tsx}"],
     darkMode: "class", // or 'media' or 'class'
