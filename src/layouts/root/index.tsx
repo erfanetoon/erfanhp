@@ -1,3 +1,4 @@
+import Sidebar from "@components/inc/sidebar";
 import { FC, ReactNode } from "react";
 
 interface Props {
@@ -9,11 +10,20 @@ const RootLayout: FC<Props> = ({ children }) => {
         <section className="w-screen md:h-screen">
             <div className="h-full w-full p-4 sm:p-8 md:p-0">
                 <div className="flex md:items-center md:justify-center h-full md:max-w-3xl lg:max-w-4xl xl:max-w-5xl mx-auto">
-                    <div className="flex-1 bg-white shadow-md rounded-md">
-                        <div className="grid">
-                            <div>fdsafda</div>
-                            <div>fdsafdadfsas</div>
-                        </div>
+                    <div className="flex-1">
+                        <header className="flex items-stretch">
+                            <div className="mr-auto bg-white rounded-t-3xl px-8 py-2">
+                                fdsafdsafdsafdsa
+                            </div>
+                        </header>
+                        <main className="bg-white shadow-sm rounded-3xl rounded-tl-none overflow-hidden">
+                            <div className="grid gap-2 grid-cols-12">
+                                <div className="col-span-3">
+                                    <Sidebar />
+                                </div>
+                                <div className="col-span-9">fdsafdadfsas</div>
+                            </div>
+                        </main>
 
                         {children}
                     </div>

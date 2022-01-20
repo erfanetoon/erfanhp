@@ -6,7 +6,7 @@ const appToast = {
     success(msg: string, options: ToastOptions = {}) {
         return toast.success(msg, {
             ...options,
-            className: "bg-green-500 text-white",
+            className: "bg-success text-white",
             progressClassName: "text-white",
             bodyClassName: "text-white",
             icon: <AiOutlineCheckCircle className="text-4xl text-white" />,
@@ -15,7 +15,7 @@ const appToast = {
     error(msg: string, options: ToastOptions = {}) {
         return toast.error(msg, {
             ...options,
-            className: "bg-red-500 text-white",
+            className: "bg-error text-white",
             progressClassName: "text-white",
             bodyClassName: "text-white",
             icon: <BiError className="text-4xl text-white" />,
@@ -24,7 +24,7 @@ const appToast = {
     warn(msg: string, options: ToastOptions = {}) {
         return toast.warn(msg, {
             ...options,
-            className: "bg-yellow-500 text-white",
+            className: "bg-warning text-white",
             progressClassName: "text-white",
             bodyClassName: "text-white",
             icon: <BiError className="text-4xl text-white" />,
@@ -33,7 +33,7 @@ const appToast = {
     info(msg: string, options: ToastOptions = {}) {
         return toast.info(msg, {
             ...options,
-            className: "bg-blue-500 text-white",
+            className: "bg-info text-white",
             progressClassName: "text-white",
             bodyClassName: "text-white",
             icon: <AiOutlineInfoCircle className="text-4xl text-white" />,

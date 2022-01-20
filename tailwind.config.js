@@ -1,6 +1,5 @@
 const colors = require("tailwindcss/colors");
 const customColors = require("./colors");
-const plugin = require("tailwindcss/plugin");
 
 module.exports = {
     mode: process.env.NODE_ENV === "development" ? "jit" : "",
@@ -28,6 +27,7 @@ module.exports = {
             secondary: customColors.secondary,
             tertiary: customColors.tertiary,
             footer: customColors.footer,
+            "sidebar-bg": colors["sidebar-bg"],
         },
         extend: {
             boxShadow: {
@@ -252,13 +252,5 @@ module.exports = {
         wordBreak: ["responsive"],
         zIndex: ["responsive", "focus-within", "focus"],
     },
-    plugins: [
-        plugin(function ({ addVariant, e }) {
-            addVariant("ltr", ({ modifySelectors, separator }) => {
-                modifySelectors(({ className }) => {
-                    return `.ltr .${e(`ltr${separator}${className}`)}`;
-                });
-            });
-        }),
-    ],
+    plugins: [],
 };

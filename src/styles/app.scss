@@ -8,5 +8,6 @@
 @import "fonts";
 
 @layer components {
-    @import "layouts/_root.scss";
+    @import "layouts/root";
+    @import "components/public/modal";
 }

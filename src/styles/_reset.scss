@@ -6,17 +6,10 @@ body {
     width: 100vw;
     direction: rtl;
     text-align: right;
-    font-family: IRANSans, Arial, sans-serif !important;
 }
 
 body {
     overflow-x: hidden;
-}
-
-*,
-select,
-option {
-    font-family: IRANSans, Arial, sans-serif !important;
 }
 
 select,
@@ -27,8 +20,4 @@ textarea {
 
 button {
     outline: none !important;
-}
-
-.font-numeric {
-    font-family: IRANSansFaNum;
 }
