@@ -16,7 +16,7 @@ const Sidebar = () => {
     const [isOpenDownloadResume, setIsOpenDownloadResume] = useState(false);
 
     return (
-        <div className="bg-gray-50 p-8 rounded-l-3xl">
+        <aside className="bg-gray-50 p-8 rounded-3xl md:rounded-l-3xl">
             <img
                 src="/images/erfan-hosseinpoor.jpg"
                 alt="عرفان حسین پور"
@@ -115,21 +115,21 @@ const Sidebar = () => {
                 <div className="grid grid-cols-2 gap-4">
                     <div className="col-span-2 sm:col-span-1">
                         <div className="p-4">
-                            <button className="bg-white text-primary border-2 border-primary w-full py-4 px-8 hover:bg-primary hover:shadow-md transition-all duration-300 hover:text-white rounded-full">
+                            <button className="bg-white text-secondary-dark border-2 border-secondary-dark w-full py-4 px-8 hover:bg-secondary-dark hover:shadow-md transition-all duration-300 hover:text-white rounded-full">
                                 رزومه فارسی
                             </button>
                         </div>
                     </div>
                     <div className="col-span-2 sm:col-span-1">
                         <div className="p-4">
-                            <button className="bg-white text-primary border-2 border-primary w-full py-4 px-8 hover:bg-primary hover:shadow-md transition-all duration-300 hover:text-white rounded-full">
+                            <button className="bg-white text-secondary-dark border-2 border-secondary-dark w-full py-4 px-8 hover:bg-secondary-dark hover:shadow-md transition-all duration-300 hover:text-white rounded-full">
                                 رزومه انگلیسی
                             </button>
                         </div>
                     </div>
                 </div>
             </Modal>
-        </div>
+        </aside>
     );
 };
 
