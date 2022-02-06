@@ -13,7 +13,6 @@ const LeftToRightLayout: FC<Props> = ({ children }) => {
                 html {
                     margin: 0;
                     padding: 0;
-                    background-color: #fdfdfd;
                     direction: ltr;
                     text-align: left;
                     font-family: OpenSans, IRANSans, Arial, sans-serif !important;

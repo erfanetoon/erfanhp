@@ -1,4 +1,11 @@
-type TGlobal = "title";
+type TGlobal =
+    | "fullName"
+    | "birthday"
+    | "location"
+    | "jobTitle"
+    | "downloadResume"
+    | "englishResume"
+    | "persianResume";
 
 export type TPhrases = {
     global: Record<TGlobal, string>;
