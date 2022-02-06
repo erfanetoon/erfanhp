@@ -1,4 +1,3 @@
-import React from "react";
 import { SocialNetworks } from "@constants/global";
 import {
     BsGithub,

@@ -1,6 +1,5 @@
 import { SocialNetworks } from "@constants/global";
 import { useLang } from "@contexts/lang";
-import React from "react";
 import { BsCalendar, BsPhone } from "react-icons/bs";
 import { GoLocation } from "react-icons/go";
 import { IoMailOutline } from "react-icons/io5";

@@ -3,6 +3,10 @@ type TGlobal =
     | "birthday"
     | "location"
     | "jobTitle"
+    | "aboutMe"
+    | "workExperiences"
+    | "educations"
+    | "portfolio"
     | "downloadResume"
     | "englishResume"
     | "persianResume";
