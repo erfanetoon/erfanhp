@@ -8,7 +8,7 @@ const Global: TPhrases["global"] = {
     portfolio: "نمونه کارها",
     birthday: "20 مهر 1377",
     location: "ایران، تهران",
-    jobTitle: "طراح و توسعه دهنده وب",
+    jobTitle: "برنامه نویس و توسعه دهنده وب",
     downloadResume: "دانلود رزومه",
     englishResume: "رزومه انگلیسی",
     persianResume: "رزومه فارسی",

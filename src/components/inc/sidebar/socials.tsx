@@ -16,7 +16,7 @@ const Socials = () => {
                     target="_blank"
                     rel="noreferrer"
                 >
-                    <BsLinkedin className="text-2xl" />
+                    <BsLinkedin className="text-xl" />
                 </a>
             </div>
             <div className="mx-2">
@@ -26,7 +26,7 @@ const Socials = () => {
                     target="_blank"
                     rel="noreferrer"
                 >
-                    <BsGithub className="text-2xl" />
+                    <BsGithub className="text-xl" />
                 </a>
             </div>
             <div className="mx-2">
@@ -36,7 +36,7 @@ const Socials = () => {
                     target="_blank"
                     rel="noreferrer"
                 >
-                    <BsStackOverflow className="text-2xl" />
+                    <BsStackOverflow className="text-xl" />
                 </a>
             </div>
             <div className="mx-2">
@@ -46,7 +46,7 @@ const Socials = () => {
                     target="_blank"
                     rel="noreferrer"
                 >
-                    <BsTelegram className="text-2xl" />
+                    <BsTelegram className="text-xl" />
                 </a>
             </div>
         </div>

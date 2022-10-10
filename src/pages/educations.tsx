@@ -1,5 +1,7 @@
+import RootLayout from "@layouts/root";
+
 const Educations = () => {
-    return <div>Educations</div>;
+    return <RootLayout>Educations</RootLayout>;
 };
 
 export default Educations;

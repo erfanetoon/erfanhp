@@ -1,5 +1,7 @@
+import RootLayout from "@layouts/root";
+
 const WorkExperiences = () => {
-    return <div>WorkExperiences</div>;
+    return <RootLayout>WorkExperiences</RootLayout>;
 };
 
 export default WorkExperiences;

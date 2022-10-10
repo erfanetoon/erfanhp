@@ -10,13 +10,13 @@ const Informations = () => {
     return (
         <ul className="mb-6">
             <li className="flex items-center mb-3">
-                <BsCalendar className="text-xl ml-2 text-gray-400" />
+                <BsCalendar className="text-lg ml-2 text-gray-400" />
                 <span className="font-numeric text-gray-700">
                     {Translate("birthday")}
                 </span>
             </li>
             <li className="flex items-center mb-3">
-                <GoLocation className="text-xl ml-2 text-gray-400" />
+                <GoLocation className="text-lg ml-2 text-gray-400" />
                 <span className="font-numeric text-gray-700">
                     {Translate("location")}
                 </span>
@@ -37,7 +37,7 @@ const Informations = () => {
                     href={`tel:${SocialNetworks.phone}`}
                     className="flex items-center group"
                 >
-                    <BsPhone className="text-xl ml-2 text-gray-400" />
+                    <BsPhone className="text-lg ml-2 text-gray-400" />
                     <span className="font-numeric text-gray-700 group-hover:text-primary-dark transition-all duration-300">
                         {SocialNetworks.phone.replace("0098", "0")}
                     </span>

@@ -15,7 +15,7 @@ const Sidebar = () => {
                 <img
                     src="/images/erfan-hosseinpoor.jpg"
                     alt={Translate("fullName")}
-                    className="rounded-3xl block mb-4"
+                    className="rounded-3xl block mb-4 w-64 md:w-auto mx-auto"
                 />
             </div>
 
