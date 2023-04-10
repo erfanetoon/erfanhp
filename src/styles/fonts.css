@@ -46,6 +46,7 @@
         url("/fonts/IRANSans/IRANSansWeb_Bold.ttf") format("truetype");
 }
 
+/* Font family IRANSansFaNum for persian number in website */
 @font-face {
     font-family: IRANSansFaNum;
     font-style: normal;
@@ -94,7 +95,7 @@
         url("/fonts/IRANSans/IRANSansWeb(FaNum)_Bold.ttf") format("truetype");
 }
 
-// OpenSans
+/* Font family OpenSans for left-to-right layout */
 @font-face {
     font-family: OpenSans;
     font-style: normal;

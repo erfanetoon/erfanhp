@@ -1,13 +1,8 @@
-// Tailwind
-@import "tailwind";
+@use "tailwind";
+@use "fonts";
 
-// Reset
-@import "reset";
+@use "reset";
+@use "containers";
 
-// Fonts
-@import "fonts";
+@use "components/toast";
 
-// Public
-@import "public/scrolls";
-
-// Components

@@ -1,23 +1,23 @@
+html {
+    @apply scroll-smooth;
+    font-size: 16px;
+}
+
+html,
 body {
-    background-image: url("/images/bg-1.svg"), url("/images/bg-2.svg");
-    background-position: left top, right bottom;
-    background-repeat: no-repeat;
-    background-size: inherit;
-    background-color: #f0f0f6;
-    direction: rtl;
-    text-align: right;
+    @apply m-0 p-0;
 }
 
 body {
-    overflow-x: hidden;
+    @apply bg-gray-50 overflow-x-hidden min-h-screen;
+    font-size: 0.875rem !important;
 }
 
-select,
-input,
-textarea {
-    outline: none !important;
+html:lang(fa) body {
+    @apply font-fa;
 }
 
-button {
-    outline: none !important;
+html:lang(en) body {
+    @apply font-en;
 }
+
