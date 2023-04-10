@@ -1,7 +1,6 @@
 import RootLayout from "@layouts/root";
-import type { NextPage } from "next";
 
-const Home: NextPage = () => {
+const Home = () => {
     return <RootLayout>homepage</RootLayout>;
 };
 

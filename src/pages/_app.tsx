@@ -1,37 +1,97 @@
-import type { AppContext, AppProps } from "next/app";
-import ContextsProvider from "../contexts";
-import { TLangs } from "../utilities/lang/types";
+import NextApp from "next/app";
+import { ThemeProvider } from "@erfanetoon/react-tailwind-ui";
 import { ToastContainer } from "react-toastify";
-import "react-toastify/dist/ReactToastify.css";
+import Provider from "@contexts/provider";
 import "@styles/app.scss";
+import "swiper/scss";
+import "swiper/scss/navigation";
+import "swiper/scss/pagination";
+import "react-toastify/scss/main.scss";
+import type { AppContext, AppProps } from "next/app";
+import Backdrop from "@components/public/backdrop";
+import RouteChange from "@components/public/routeChange";
 
-interface Props {
-    defaultLocale: TLangs;
+interface State {
+    loading: boolean;
+    routeChangeLoading: boolean;
 }
 
-const App = ({ Component, pageProps, defaultLocale }: AppProps & Props) => {
-    return (
-        <ContextsProvider defaultLocale={defaultLocale}>
-            <ToastContainer
-                position="bottom-left"
-                autoClose={4000}
-                hideProgressBar
-                newestOnTop
-                closeOnClick
-                rtl
-                pauseOnFocusLoss
-                draggable
-                pauseOnHover
-            />
-            <Component {...pageProps} />
-        </ContextsProvider>
-    );
-};
+interface Props {
+    locale: TLangs;
+}
 
-App.getInitialProps = async (context: AppContext) => {
-    const { router } = context;
+class App extends NextApp<Props, {}, State> {
+    constructor(props: AppProps & Props) {
+        super(props);
+        this.state = {
+            loading: true,
+            routeChangeLoading: false,
+        };
+    }
 
-    return { defaultLocale: router.locale };
-};
+    static async getInitialProps({ ctx: { locale } }: AppContext) {
+        return { locale, pageProps: {} };
+    }
+
+    handleStart = () => {
+        this.setState({ routeChangeLoading: true });
+    };
+
+    handleStop = () => {
+        this.setState({ routeChangeLoading: false });
+    };
+
+    componentDidMount(): void {
+        setTimeout(() => {
+            this.setState({ loading: false });
+        }, 400);
+
+        this.props.router.events.on("routeChangeStart", this.handleStart);
+        this.props.router.events.on("routeChangeComplete", this.handleStop);
+        this.props.router.events.on("routeChangeError", this.handleStop);
+    }
+
+    componentWillUnmount(): void {
+        this.props.router.events.off("routeChangeStart", this.handleStart);
+        this.props.router.events.off("routeChangeComplete", this.handleStop);
+        this.props.router.events.off("routeChangeError", this.handleStop);
+    }
+
+    render() {
+        const { Component, pageProps, locale } = this.props;
+        const { loading, routeChangeLoading } = this.state;
+
+        return (
+            <ThemeProvider
+                global={{
+                    direction: locale === "en" ? "ltr" : "rtl",
+                }}
+            >
+                <Provider>
+                    <Backdrop loading={loading} />
+
+                    <RouteChange loading={routeChangeLoading} />
+
+                    <ToastContainer
+                        position="bottom-left"
+                        autoClose={4000}
+                        theme="colored"
+                        className="custom-toast"
+                        rtl
+                        hideProgressBar
+                        newestOnTop
+                        closeOnClick
+                        pauseOnFocusLoss
+                        draggable
+                        pauseOnHover
+                    />
+
+                    <Component {...pageProps} />
+                </Provider>
+            </ThemeProvider>
+        );
+    }
+}
 
 export default App;
+
