@@ -1,34 +1,47 @@
+import FloatInfo from "@components/inc/floatInfo";
 import Header from "@components/inc/header";
 import Sidebar from "@components/inc/sidebar";
+import { useDark } from "@contexts/dark";
+import { IconButton } from "@erfanetoon/react-tailwind-ui";
 import { FC, ReactNode } from "react";
+import { BsSun } from "react-icons/bs";
 
 interface Props {
     children: ReactNode;
 }
 
 const RootLayout: FC<Props> = ({ children }) => {
-    return (
-        <section className="min-h-screen md:w-screen md:h-screen">
-            <div className="h-full w-full p-4 sm:p-8 md:p-0">
-                <div className="flex md:items-center md:justify-center h-full md:max-w-3xl lg:max-w-4xl xl:max-w-5xl mx-auto">
-                    <div className="flex-1 h-full py-10">
-                        <Header />
+    const { handleChange } = useDark();
 
-                        <main className="bg-white shadow-sm rounded-3xl sm:rounded-tl-none sm:rounded-tr-none md:rounded-tr-3xl md:rounded-tl-none overflow-hidden">
-                            <div className="grid gap-2 grid-cols-12">
-                                <div className="col-span-12 md:col-span-4 xl:col-span-3">
-                                    <Sidebar />
-                                </div>
-                                <div className="col-span-12 md:col-span-8 xl:col-span-9">
-                                    <div className="p-4">{children}</div>
-                                </div>
-                            </div>
-                        </main>
+    return (
+        <section className="app-container py-4">
+            <section className="grid lg:grid-cols-12 gap-6">
+                <section className="lg:hidden">
+                    <FloatInfo />
+                </section>
+
+                <div className="lg:col-span-4 hidden lg:block">
+                    <Sidebar />
+
+                    <div
+                        className="h-12 w-12 rounded-full dark:bg-gray-600 bg-white dark:shadow-gray-700 shadow-xl flex items-center justify-center cursor-pointer mt-4"
+                        onClick={handleChange}
+                    >
+                        <BsSun className="text-2xl dark:text-white" />
                     </div>
                 </div>
-            </div>
+
+                <div className="lg:col-span-8">
+                    <div className="mb-4">
+                        <Header />
+                    </div>
+
+                    <main>{children}</main>
+                </div>
+            </section>
         </section>
     );
 };
 
 export default RootLayout;
+
