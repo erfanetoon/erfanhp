@@ -38,19 +38,27 @@ const FaDefinitions: Record<TWords | TLangs, string> = {
     wincaTitle: "وینکا",
     smartpathTitle: "مسیر هوشمند",
 
-    karanLink: "",
-    kojaLink: "",
-    wincaLink: "",
-    vocalLink: "",
-    monitorTamiratLink: "",
+    karanLink: "سایت کاران",
+    kojaLink: "سامانه ردیابی کجا",
+    wincaLink: "سایت وینکا",
+    vocalLink: "سایت وکال",
+    monitorTamiratLink: "سایت تعمیرات مانیتور",
 
     monitorTamirat: "",
     laravelRedisGUI: "",
     winca: "",
     vocal: "",
-    irpishbiniV1: "",
-    irpishbiniV2: "",
+    irpishbiniV1: "پیشبینی مسابقات فوتبال V1",
+    irpishbiniV2: "پیشبینی مسابقات فوتبال V2",
     tailwindUiComponents: "",
+
+    faradidDuration: "",
+    wincaDuration: "",
+    smartpathDuration: "",
+    karanDuration: "",
+    maktabSharifDuration: "",
+    aryanaDesignDuration: "",
+    freelanceDuration: "",
 };
 
 export default FaDefinitions;

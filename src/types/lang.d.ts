@@ -43,5 +43,12 @@ type TWords =
     | "wincaLink"
     | "karanLink"
     | "vocalLink"
-    | "monitorTamiratLink";
+    | "monitorTamiratLink"
+    | "faradidDuration"
+    | "wincaDuration"
+    | "smartpathDuration"
+    | "karanDuration"
+    | "maktabSharifDuration"
+    | "aryanaDesignDuration"
+    | "freelanceDuration";
 

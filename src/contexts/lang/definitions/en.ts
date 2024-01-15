@@ -51,6 +51,14 @@ const EnDefinitions: Record<TWords | TLangs, string> = {
     irpishbiniV1: "",
     irpishbiniV2: "",
     tailwindUiComponents: "",
+
+    faradidDuration: "",
+    wincaDuration: "",
+    smartpathDuration: "",
+    karanDuration: "",
+    maktabSharifDuration: "",
+    aryanaDesignDuration: "",
+    freelanceDuration: "",
 };
 
 export default EnDefinitions;
