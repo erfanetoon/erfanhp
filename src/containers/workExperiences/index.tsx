@@ -11,7 +11,7 @@ const WorkExperiencesContainer = () => {
             <h2 className="text-5xl font-bold flex items-center gap-12 mb-12">
                 <span className="min-w-max">{phrases.workExperiences}</span>
 
-                <div className="bg-rose-500 h-0.5 max-w-48 w-full inline-block" />
+                <div className="bg-rose-500 h-0.5 max-w-[192px] w-full inline-block" />
             </h2>
 
             <section className="grid grid-cols-1 gap-4">
