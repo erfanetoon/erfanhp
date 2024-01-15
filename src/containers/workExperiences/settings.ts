@@ -29,7 +29,7 @@ export const WorkExperienceItems: {
         tags: [
             "React",
             "Javascript",
-            "typescript",
+            "Typescript",
             "Nextjs",
             "Open Layers",
             "Vite",
@@ -66,7 +66,7 @@ export const WorkExperienceItems: {
         tags: [
             "React",
             "Javascript",
-            "typescript",
+            "Typescript",
             "Nextjs",
             "Vite",
             "Tailwind",
@@ -91,7 +91,7 @@ export const WorkExperienceItems: {
         tags: [
             "React",
             "Javascript",
-            "typescript",
+            "Typescript",
             "Nextjs",
             "Vite",
             "Tailwind",
@@ -118,7 +118,7 @@ export const WorkExperienceItems: {
         tags: [
             "React",
             "Javascript",
-            "typescript",
+            "Typescript",
             "Nextjs",
             "Material UI",
             "Bootstrap",
@@ -180,7 +180,7 @@ export const WorkExperienceItems: {
         tags: [
             "React",
             "Javascript",
-            "typescript",
+            "Typescript",
             "Nextjs",
             "Tailwind",
             "Bootstrap",
