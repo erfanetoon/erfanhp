@@ -15,7 +15,7 @@ const RootLayout: FC<Props> = ({ children }) => {
 
     return (
         <section className="app-container py-4">
-            <section className="grid lg:grid-cols-12 gap-6">
+            <section className="grid grid-cols-1 lg:grid-cols-12 gap-6">
                 <section className="lg:hidden">
                     <FloatInfo />
                 </section>

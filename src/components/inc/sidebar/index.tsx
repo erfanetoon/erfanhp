@@ -4,7 +4,7 @@ import Contact from "./contact";
 
 const Sidebar = () => {
     return (
-        <aside className="bg-white dark:bg-gray-700 shadow-md rounded-3xl p-8 relative mt-32">
+        <aside className="bg-white dark:bg-gray-700 rounded-3xl p-8 relative mt-32">
             <div className="absolute -top-32 start-0 w-full">
                 <Image
                     alt=""

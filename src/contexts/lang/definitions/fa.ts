@@ -10,6 +10,18 @@ const FaDefinitions: Record<TWords | TLangs, string> = {
     location: "ایران، تهران",
     locationText: "محل زندگی",
 
+    aboutMe: "درباره من",
+    "aboutMe.description": "aboutMe.description",
+    home: "خانه",
+    tools: "ابزارها",
+    skills: "مهارت ها",
+    workExperiences: "سوابق کاری",
+    portfolio: "نمونه کارها",
+    whatIDo: "کارهایی که انجام میدم!",
+    fullTime: "تمام وقت",
+    partTime: "پاره وقت",
+    remote: "دورکاری",
+
     github: "گیت هاب",
     linkedin: "لینکدین",
     stackOverflow: "استک اورفلو",
@@ -17,6 +29,28 @@ const FaDefinitions: Record<TWords | TLangs, string> = {
 
     en: "English",
     fa: "فارسی",
+
+    aryanaDesignTitle: "طراحی آریانا",
+    faradidTitle: "فرادید",
+    freelancerTitle: "فریلنسر",
+    karanTitle: "کاران",
+    maktabSharifTitle: "مکتب شریف",
+    wincaTitle: "وینکا",
+    smartpathTitle: "مسیر هوشمند",
+
+    karanLink: "",
+    kojaLink: "",
+    wincaLink: "",
+    vocalLink: "",
+    monitorTamiratLink: "",
+
+    monitorTamirat: "",
+    laravelRedisGUI: "",
+    winca: "",
+    vocal: "",
+    irpishbiniV1: "",
+    irpishbiniV2: "",
+    tailwindUiComponents: "",
 };
 
 export default FaDefinitions;

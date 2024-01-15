@@ -10,6 +10,18 @@ const EnDefinitions: Record<TWords | TLangs, string> = {
     location: "Tehran, Iran",
     locationText: "Location",
 
+    aboutMe: "About Me",
+    "aboutMe.description": "aboutMe.description",
+    home: "Home",
+    tools: "Tools",
+    skills: "Skills",
+    workExperiences: "Work Experiences",
+    portfolio: "Portfolio",
+    whatIDo: "The things I do!",
+    fullTime: "Full Time",
+    partTime: "Part Time",
+    remote: "Remote",
+
     github: "Github",
     linkedin: "Linkedin",
     stackOverflow: "Stack Overflow",
@@ -17,6 +29,28 @@ const EnDefinitions: Record<TWords | TLangs, string> = {
 
     en: "English",
     fa: "فارسی",
+
+    aryanaDesignTitle: "Aryana Design",
+    faradidTitle: "Faradid",
+    freelancerTitle: "Freelancer",
+    karanTitle: "Karan",
+    maktabSharifTitle: "Maktab Sharif",
+    wincaTitle: "Winca",
+    smartpathTitle: "SmartPath",
+
+    karanLink: "",
+    kojaLink: "",
+    wincaLink: "",
+    vocalLink: "",
+    monitorTamiratLink: "",
+
+    monitorTamirat: "",
+    laravelRedisGUI: "",
+    winca: "",
+    vocal: "",
+    irpishbiniV1: "",
+    irpishbiniV2: "",
+    tailwindUiComponents: "",
 };
 
 export default EnDefinitions;
