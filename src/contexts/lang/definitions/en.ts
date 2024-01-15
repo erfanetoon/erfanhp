@@ -15,7 +15,7 @@ const EnDefinitions: Record<TWords | TLangs, string> = {
     home: "Home",
     tools: "Tools",
     skills: "Skills",
-    workExperiences: "Work Experiences",
+    workExperiences: "Experiences",
     portfolio: "Portfolio",
     whatIDo: "The things I do!",
     fullTime: "Full Time",

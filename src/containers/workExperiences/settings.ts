@@ -43,7 +43,7 @@ export const WorkExperienceItems: {
         ],
     },
     {
-        title: "Web Developer",
+        title: "Full Stack Engineer",
         company: "wincaTitle",
         type: "fullTime",
         duration: "wincaDuration",

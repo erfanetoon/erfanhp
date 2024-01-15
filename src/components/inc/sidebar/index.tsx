@@ -7,10 +7,10 @@ const Sidebar = () => {
         <aside className="bg-white dark:bg-gray-700 rounded-3xl p-8 relative mt-32">
             <div className="absolute -top-32 start-0 w-full">
                 <Image
-                    alt=""
+                    alt="Erfan Hosseinpoor - عرفان حسین پور"
                     fill
                     className="!relative rounded-3xl overflow-hidden !h-64 !w-64 mx-auto"
-                    src="/images/bg-light.jpg"
+                    src="/images/erfan-hosseinpoor.jpg"
                 />
             </div>
 

@@ -23,7 +23,7 @@ const Intro = () => {
                             target="_blank"
                             className="inline-block"
                         >
-                            <div className="w-11 h-11 flex items-center justify-center bg-gray-100 mx-1 rounded-2xl">
+                            <div className="w-11 h-11 flex items-center justify-center bg-gray-100 dark:bg-gray-800 mx-1 rounded-2xl">
                                 <item.Icon
                                     className={twMerge("text-2xl", item.color)}
                                 />

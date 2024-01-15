@@ -9,14 +9,14 @@ const FloatInfo = () => {
     const { phrases } = useLang();
 
     return (
-        <div className="fixed bottom-0 bg-white dark:bg-gray-700 right-0 left-0 py-4 shadow-xl">
+        <div className="fixed bottom-0 bg-white dark:bg-gray-700 right-0 left-0 py-4 shadow-xl z-50">
             <div className="app-container">
                 <section className="relative">
                     <Image
                         fill
                         className="!h-20 !w-20 xs:!h-24 xs:!w-24 !-top-20 xs:!-top-full xs:!-mt-4 !start-1/2 xs:!start-0 ltr:-translate-x-1/2 rtl:translate-x-1/2 xs:!translate-x-0 rounded-xl"
-                        alt=""
-                        src="/images/bg-dark.jpg"
+                        alt="Erfan Hosseinpoor - عرفان حسین پور"
+                        src="/images/erfan-hosseinpoor.jpg"
                     />
 
                     <div className="grid xs:grid-cols-12 sm:grid-cols-2 items-center">
