@@ -22,13 +22,6 @@ const RootLayout: FC<Props> = ({ children }) => {
 
                 <div className="lg:col-span-4 hidden lg:block">
                     <Sidebar />
-
-                    <div
-                        className="h-12 w-12 rounded-full dark:bg-gray-600 bg-white dark:shadow-gray-700 shadow-xl flex items-center justify-center cursor-pointer mt-4"
-                        onClick={handleChange}
-                    >
-                        <BsSun className="text-2xl dark:text-white" />
-                    </div>
                 </div>
 
                 <div className="lg:col-span-8">
@@ -39,6 +32,13 @@ const RootLayout: FC<Props> = ({ children }) => {
                     <main>{children}</main>
                 </div>
             </section>
+
+            <div
+                className="h-12 w-12 absolute bottom-0 right-0 rounded-full dark:bg-gray-600 bg-white dark:shadow-gray-700 shadow-xl flex items-center justify-center cursor-pointer mt-4"
+                onClick={handleChange}
+            >
+                <BsSun className="text-2xl dark:text-white" />
+            </div>
         </section>
     );
 };

@@ -14,13 +14,13 @@ const FloatInfo = () => {
                 <section className="relative">
                     <Image
                         fill
-                        className="!h-20 !w-20 xs:!h-24 xs:!w-24 !bottom-auto !-top-12 !right-0 rounded-xl"
+                        className="!h-20 !w-20 xs:!h-24 xs:!w-24 !-top-20 xs:!-top-full xs:!-mt-4 !start-1/2 xs:!start-0 ltr:-translate-x-1/2 rtl:translate-x-1/2 xs:!translate-x-0 rounded-xl"
                         alt=""
                         src="/images/bg-dark.jpg"
                     />
 
                     <div className="grid xs:grid-cols-12 sm:grid-cols-2 items-center">
-                        <section className="xs:pr-28 text-center xs:text-start mb-4 xs:mb-0 xs:col-span-7 sm:col-span-1">
+                        <section className="text-center xs:text-start mb-4 xs:mb-0 xs:col-span-7 sm:col-span-1">
                             <h1 className="text-3xl font-medium mb-1 dark:text-white">
                                 {phrases.fullName}
                             </h1>
@@ -92,12 +92,18 @@ const FloatInfo = () => {
 
             <style>{`
                 body {
-                    padding-bottom: 214px
+                    padding-bottom: 246px
                 }
 
-                @media screen and (min-width: 640px) {
+                @media screen and (min-width: 480px) {
                     body {
-                        padding-bottom: 138px
+                        padding-bottom: 180px
+                    }
+                }
+
+                @media screen and (min-width: 1024px) {
+                    body {
+                        padding-bottom: 0
                     }
                 }
             `}</style>

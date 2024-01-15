@@ -13,7 +13,7 @@ const Contact = () => {
     return (
         <address className="bg-gray-100 dark:bg-gray-800 p-4 rounded-3xl not-italic">
             <section className="flex items-center">
-                <div className="w-11 h-11 rounded-2xl bg-white dark:bg-gray-700 p-2 inline-flex items-center justify-center ml-2 shadow-lg">
+                <div className="w-11 h-11 rounded-2xl bg-white dark:bg-gray-700 p-2 inline-flex items-center justify-center me-2 shadow-lg">
                     <BsTelephone className="text-2xl text-rose-500" />
                 </div>
 
@@ -36,7 +36,7 @@ const Contact = () => {
             <div className="h-0.5 bg-white rounded-full my-4" />
 
             <section className="flex items-center">
-                <div className="w-11 h-11 rounded-2xl bg-white dark:bg-gray-700 p-2 inline-flex items-center justify-center ml-2 shadow-lg">
+                <div className="w-11 h-11 rounded-2xl bg-white dark:bg-gray-700 p-2 inline-flex items-center justify-center me-2 shadow-lg">
                     <BsEnvelopeCheck className="text-2xl text-rose-500" />
                 </div>
 
@@ -59,7 +59,7 @@ const Contact = () => {
             <div className="h-0.5 bg-white rounded-full my-4" />
 
             <section className="flex items-center">
-                <div className="w-11 h-11 rounded-2xl bg-white dark:bg-gray-700 p-2 inline-flex items-center justify-center ml-2 shadow-lg">
+                <div className="w-11 h-11 rounded-2xl bg-white dark:bg-gray-700 p-2 inline-flex items-center justify-center me-2 shadow-lg">
                     <BsMap className="text-2xl text-rose-500" />
                 </div>
 
@@ -77,7 +77,7 @@ const Contact = () => {
             <div className="h-0.5 bg-white rounded-full my-4" />
 
             <section className="flex items-center">
-                <div className="w-11 h-11 rounded-2xl bg-white dark:bg-gray-700 p-2 inline-flex items-center justify-center ml-2 shadow-lg">
+                <div className="w-11 h-11 rounded-2xl bg-white dark:bg-gray-700 p-2 inline-flex items-center justify-center me-2 shadow-lg">
                     <BsCalendar className="text-2xl text-rose-500" />
                 </div>
 

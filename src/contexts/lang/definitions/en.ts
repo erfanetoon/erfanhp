@@ -1,7 +1,7 @@
 const EnDefinitions: Record<TWords | TLangs, string> = {
     title: "Erfan Hosseinpoor",
     fullName: "Erfan Hosseinpoor",
-    myJobTitle: "Web Developer",
+    myJobTitle: "Frontend Developer",
 
     emailText: "Email",
     phoneText: "Phone",

@@ -2,14 +2,14 @@ import NextApp from "next/app";
 import { ThemeProvider } from "@erfanetoon/react-tailwind-ui";
 import { ToastContainer } from "react-toastify";
 import Provider from "@contexts/provider";
-import "@styles/app.scss";
+import type { AppContext, AppProps } from "next/app";
+import Backdrop from "@components/public/backdrop";
+import RouteChange from "@components/public/routeChange";
 import "swiper/scss";
 import "swiper/scss/navigation";
 import "swiper/scss/pagination";
 import "react-toastify/scss/main.scss";
-import type { AppContext, AppProps } from "next/app";
-import Backdrop from "@components/public/backdrop";
-import RouteChange from "@components/public/routeChange";
+import "@styles/app.scss";
 
 interface State {
     loading: boolean;
@@ -65,6 +65,7 @@ class App extends NextApp<Props, {}, State> {
             <ThemeProvider
                 global={{
                     direction: locale === "en" ? "ltr" : "rtl",
+                    borderRadius: "rounded-xl",
                 }}
             >
                 <Provider>
