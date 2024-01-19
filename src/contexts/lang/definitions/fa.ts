@@ -11,13 +11,20 @@ const FaDefinitions: Record<TWords | TLangs, string> = {
     locationText: "محل زندگی",
 
     aboutMe: "درباره من",
-    "aboutMe.description": "aboutMe.description",
+    "aboutMe.description":
+        "سلام! من یک توسعه دهنده فرانت‌اند با علاقه به ایجاد وب‌سایت‌های دیدنی و جذاب هستم. از تبدیل ایده‌های طراحی به واقعیت با استفاده از HTML، CSS، JavaScript و TypeScript لذت می‌برم. تاکنون در پروژه‌های مختلفی کار کرده‌ام که در آنها با تیم‌ها همکاری کرده‌ام تا وب‌سایت‌هایی را بسازیم که نه تنها کارآمد، بلکه ظاهری جذاب نیز داشته باشند. من در استفاده از ابزارهایی مانند React و Next.js تخصص دارم. اگر به دنبال یک فرد توانمند و علاقمند به ایجاد وب‌سایت‌های جذاب و کاربرپسند هستید، خوشحال می‌شوم که با هم در ارتباط باشیم!",
     home: "خانه",
     tools: "ابزارها",
     skills: "مهارت ها",
     workExperiences: "سوابق کاری",
     portfolio: "نمونه کارها",
     whatIDo: "کارهایی که انجام میدم!",
+    "whatIDo.item1.title": "Frontend",
+    "whatIDo.item1.description":
+        "ماهر در ایجاد کد React، Next.js، Javascript، و Typescript ساختارمند برای ایجاد رابط کاربری دیدنی و واکنش‌پذیر.",
+    "whatIDo.item2.title": "Backend",
+    "whatIDo.item2.description":
+        "تسلط قوی بر Node.js، Express، و Nest.js برای توسعه عملکردها و API های پویا و تعاملی در زمینه بک‌اند.",
     fullTime: "تمام وقت",
     partTime: "پاره وقت",
     remote: "دورکاری",
@@ -59,7 +66,13 @@ const FaDefinitions: Record<TWords | TLangs, string> = {
     maktabSharifDuration: "بهمن 1399 - مرداد 1400",
     aryanaDesignDuration: "شهریور 1398 - بهمن 1399",
     freelanceDuration: "تیر 1396 - مهر 1398",
+
+    "404.title": "صفحه مورد نظر یافت نشد!",
+    "404.description":
+        "با بازگشت به صفحه اصلی میتوانید صفحات دیگر وب سایت را بازدید نمایید",
+    "404.backToHome": "بازگشت به صفحه اصلی",
+    "500.title": "در حال حاظر در دسترس نمی باشد",
+    "500.description": "با تشکر از صبوری شما به زودی باز خواهیم گشت",
 };
 
 export default FaDefinitions;
-

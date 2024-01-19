@@ -1,12 +1,17 @@
 import HomeContainer from "@containers/home";
+import { useLang } from "@contexts/lang";
 import RootLayout from "@layouts/root";
 import Head from "next/head";
 
 const Home = () => {
+    const { phrases } = useLang();
+
     return (
         <RootLayout>
             <Head>
-                <title>Erfan Hosseinpoor - Frontend Developer</title>
+                <title>
+                    {phrases.title} - {phrases.myJobTitle}
+                </title>
             </Head>
 
             <HomeContainer />
@@ -15,4 +20,3 @@ const Home = () => {
 };
 
 export default Home;
-

@@ -20,6 +20,10 @@ type TWords =
     | "portfolio"
     | "tools"
     | "whatIDo"
+    | "whatIDo.item1.title"
+    | "whatIDo.item1.description"
+    | "whatIDo.item2.title"
+    | "whatIDo.item2.description"
     | "aboutMe"
     | "aboutMe.description"
     | "winca"
@@ -50,5 +54,9 @@ type TWords =
     | "karanDuration"
     | "maktabSharifDuration"
     | "aryanaDesignDuration"
-    | "freelanceDuration";
-
+    | "freelanceDuration"
+    | "404.title"
+    | "404.description"
+    | "404.backToHome"
+    | "500.title"
+    | "500.description";

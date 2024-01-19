@@ -1,12 +1,17 @@
 import PortfoliContainer from "@containers/portfolio";
+import { useLang } from "@contexts/lang";
 import RootLayout from "@layouts/root";
 import Head from "next/head";
 
 const Portfolio = () => {
+    const { phrases } = useLang();
+
     return (
         <RootLayout>
             <Head>
-                <title>Erfan Hosseinpoor - Portfolio</title>
+                <title>
+                    {phrases.title} - {phrases.portfolio}
+                </title>
             </Head>
 
             <PortfoliContainer />
@@ -15,4 +20,3 @@ const Portfolio = () => {
 };
 
 export default Portfolio;
-

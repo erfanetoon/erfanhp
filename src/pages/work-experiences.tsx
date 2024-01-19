@@ -1,12 +1,17 @@
 import WorkExperiencesContainer from "@containers/workExperiences";
+import { useLang } from "@contexts/lang";
 import RootLayout from "@layouts/root";
 import Head from "next/head";
 
 const WorkExperiences = () => {
+    const { phrases } = useLang();
+
     return (
         <RootLayout>
             <Head>
-                <title>Erfan Hosseinpoor - Work Experiences</title>
+                <title>
+                    {phrases.title} - {phrases.workExperiences}
+                </title>
             </Head>
 
             <WorkExperiencesContainer />
@@ -15,4 +20,3 @@ const WorkExperiences = () => {
 };
 
 export default WorkExperiences;
-
