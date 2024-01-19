@@ -6,7 +6,7 @@ const Tools = () => {
     const { phrases } = useLang();
 
     return (
-        <section className="bg-gray-100 dark:bg-gray-800 rounded-xl px-4 py-6 w-full">
+        <section className="bg-gray-100 dark:bg-gray-800 rounded-2xl px-4 py-6 w-full">
             <h2 className="text-center text-3xl font-bold gap-12 mb-4 tracking-wider">
                 {phrases.tools}
             </h2>
@@ -120,4 +120,3 @@ const Tools = () => {
 };
 
 export default Tools;
-

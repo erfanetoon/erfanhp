@@ -11,7 +11,7 @@ const WhatIDo = () => {
             </h2>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <article className="bg-primary-50 dark:bg-gray-800 rounded-xl p-6 flex gap-4">
+                <article className="bg-primary-50 dark:bg-gray-800 rounded-2xl p-6 flex gap-4">
                     <BsFront className="text-primary-500 text-6xl min-w-max" />
 
                     <div>
@@ -25,7 +25,7 @@ const WhatIDo = () => {
                     </div>
                 </article>
 
-                <article className="bg-secondary-50 dark:bg-gray-800 rounded-xl p-6 flex gap-4">
+                <article className="bg-secondary-50 dark:bg-gray-800 rounded-2xl p-6 flex gap-4">
                     <BsBack className="text-secondary-500 text-6xl min-w-max" />
 
                     <div>

@@ -65,7 +65,7 @@ class App extends NextApp<Props, {}, State> {
             <ThemeProvider
                 global={{
                     direction: locale === "en" ? "ltr" : "rtl",
-                    borderRadius: "rounded-xl",
+                    borderRadius: "rounded-2xl",
                 }}
             >
                 <Provider>
@@ -95,4 +95,3 @@ class App extends NextApp<Props, {}, State> {
 }
 
 export default App;
-

@@ -7,7 +7,7 @@ const WorkExperiencesContainer = () => {
     const { phrases } = useLang();
 
     return (
-        <section className="bg-white dark:bg-gray-700 dark:text-white p-8 rounded-xl">
+        <section className="bg-white dark:bg-gray-700 dark:text-white p-8 rounded-2xl">
             <h2 className="text-5xl font-bold flex items-center gap-12 mb-12">
                 <span className="min-w-max">{phrases.workExperiences}</span>
 
@@ -19,7 +19,7 @@ const WorkExperiencesContainer = () => {
                     <article
                         key={experience.company}
                         className={twMerge(
-                            "dark:bg-gray-800 rounded-xl p-6",
+                            "dark:bg-gray-800 rounded-2xl p-6",
                             experience.colorClassName
                         )}
                     >
@@ -67,4 +67,3 @@ const WorkExperiencesContainer = () => {
 };
 
 export default WorkExperiencesContainer;
-

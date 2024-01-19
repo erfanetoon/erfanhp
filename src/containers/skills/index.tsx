@@ -7,14 +7,14 @@ const SkillsContainer = () => {
     const { phrases } = useLang();
 
     return (
-        <section className="bg-white dark:bg-gray-700 dark:text-white p-8 rounded-xl">
+        <section className="bg-white dark:bg-gray-700 dark:text-white p-8 rounded-2xl">
             <h2 className="text-5xl font-bold flex items-center gap-12 mb-12">
                 <span className="min-w-max">{phrases.skills}</span>
 
                 <div className="bg-rose-500 h-0.5 max-w-[192px] w-full inline-block" />
             </h2>
 
-            <section className="bg-primary-50 dark:bg-gray-800 rounded-xl px-4 py-6 w-full mb-8">
+            <section className="bg-primary-50 dark:bg-gray-800 rounded-2xl px-4 py-6 w-full mb-8">
                 <h2 className="text-center text-3xl font-bold gap-12 mb-8 tracking-wider">
                     {phrases.skills + " Frontend"}
                 </h2>
@@ -39,7 +39,7 @@ const SkillsContainer = () => {
                 </div>
             </section>
 
-            <section className="bg-secondary-50 dark:bg-gray-800 rounded-xl px-4 py-6 w-full mb-8">
+            <section className="bg-secondary-50 dark:bg-gray-800 rounded-2xl px-4 py-6 w-full mb-8">
                 <h2 className="text-center text-3xl font-bold gap-12 mb-4 tracking-wider">
                     {phrases.skills + " Backend"}
                 </h2>
@@ -64,7 +64,7 @@ const SkillsContainer = () => {
                 </div>
             </section>
 
-            <section className="bg-tertiary-50 dark:bg-gray-800 rounded-xl px-4 py-6 w-full mb-8">
+            <section className="bg-tertiary-50 dark:bg-gray-800 rounded-2xl px-4 py-6 w-full mb-8">
                 <h2 className="text-center text-3xl font-bold gap-12 mb-4 tracking-wider">
                     {phrases.skills + " Master"}
                 </h2>
@@ -89,7 +89,7 @@ const SkillsContainer = () => {
                 </div>
             </section>
 
-            <section className="bg-yellow-50 dark:bg-gray-800 rounded-xl px-4 py-6 w-full">
+            <section className="bg-yellow-50 dark:bg-gray-800 rounded-2xl px-4 py-6 w-full">
                 <h2 className="text-center text-3xl font-bold gap-12 mb-4 tracking-wider">
                     Soft Skills
                 </h2>
@@ -114,4 +114,3 @@ const SkillsContainer = () => {
 };
 
 export default SkillsContainer;
-

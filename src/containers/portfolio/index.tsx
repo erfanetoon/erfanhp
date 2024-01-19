@@ -8,7 +8,7 @@ const PortfoliContainer = () => {
     const { phrases } = useLang();
 
     return (
-        <section className="bg-white dark:bg-gray-700 dark:text-white p-8 rounded-xl">
+        <section className="bg-white dark:bg-gray-700 dark:text-white p-8 rounded-2xl">
             <h2 className="text-5xl font-bold flex items-center gap-12 mb-4">
                 <span className="min-w-max">{phrases.portfolio}</span>
 
@@ -46,7 +46,7 @@ const PortfoliContainer = () => {
                     >
                         <article
                             className={twMerge(
-                                "dark:bg-gray-800 rounded-xl p-6",
+                                "dark:bg-gray-800 rounded-2xl p-6",
                                 portfolio.colorClassName
                             )}
                         >
@@ -81,4 +81,3 @@ const PortfoliContainer = () => {
 };
 
 export default PortfoliContainer;
-

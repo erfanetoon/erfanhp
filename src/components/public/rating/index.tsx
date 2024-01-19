@@ -14,7 +14,7 @@ const Rating = ({ value, className, activeClassName }: Props) => {
                     <div
                         key={i}
                         className={twMerge(
-                            "border h-4 w-4 rounded-xl",
+                            "border h-4 w-4 rounded-2xl",
                             className,
                             value > i && activeClassName
                         )}
@@ -26,4 +26,3 @@ const Rating = ({ value, className, activeClassName }: Props) => {
 };
 
 export default Rating;
-

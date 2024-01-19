@@ -4,7 +4,7 @@ import WhatIDo from "./whatIDo";
 
 const HomeContainer = () => {
     return (
-        <section className="bg-white dark:bg-gray-700 dark:text-white p-8 rounded-xl">
+        <section className="bg-white dark:bg-gray-700 dark:text-white p-8 rounded-2xl">
             <AboutMe />
 
             <WhatIDo />
@@ -15,4 +15,3 @@ const HomeContainer = () => {
 };
 
 export default HomeContainer;
-

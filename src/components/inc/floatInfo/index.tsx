@@ -14,7 +14,7 @@ const FloatInfo = () => {
                 <section className="relative">
                     <Image
                         fill
-                        className="!h-20 !w-20 xs:!h-24 xs:!w-24 !-top-20 xs:!-top-full xs:!-mt-4 !start-1/2 xs:!start-0 ltr:-translate-x-1/2 rtl:translate-x-1/2 xs:!translate-x-0 rounded-xl"
+                        className="!h-20 !w-20 xs:!h-24 xs:!w-24 !-top-20 xs:!-top-full xs:!-mt-4 !start-1/2 xs:!start-0 ltr:-translate-x-1/2 rtl:translate-x-1/2 xs:!translate-x-0 rounded-2xl"
                         alt="Erfan Hosseinpoor - عرفان حسین پور"
                         src="/images/erfan-hosseinpoor.jpg"
                     />
@@ -73,7 +73,7 @@ const FloatInfo = () => {
                                             target="_blank"
                                             className="inline-block"
                                         >
-                                            <div className="w-8 h-8 flex items-center justify-center bg-gray-200 hover:bg-gray-100 mx-1 rounded-xl transition-all duration-300">
+                                            <div className="w-8 h-8 flex items-center justify-center bg-gray-200 hover:bg-gray-100 mx-1 rounded-2xl transition-all duration-300">
                                                 <item.Icon
                                                     className={twMerge(
                                                         "text-xl",
@@ -112,4 +112,3 @@ const FloatInfo = () => {
 };
 
 export default FloatInfo;
-
