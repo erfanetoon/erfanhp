@@ -19,7 +19,7 @@ const WhatIDo = () => {
                             {phrases["whatIDo.item1.title"]}
                         </h3>
 
-                        <p className="text-gray-700">
+                        <p className="text-gray-700 dark:text-white">
                             {phrases["whatIDo.item1.description"]}
                         </p>
                     </div>
@@ -33,7 +33,7 @@ const WhatIDo = () => {
                             {phrases["whatIDo.item2.title"]}
                         </h3>
 
-                        <p className="text-gray-700">
+                        <p className="text-gray-700 dark:text-white">
                             {phrases["whatIDo.item2.description"]}
                         </p>
                     </div>
@@ -44,3 +44,4 @@ const WhatIDo = () => {
 };
 
 export default WhatIDo;
+

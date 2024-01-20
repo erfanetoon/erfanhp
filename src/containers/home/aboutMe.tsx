@@ -11,7 +11,7 @@ const AboutMe = () => {
                 <div className="bg-rose-500 h-0.5 max-w-[192px] w-full inline-block" />
             </h2>
 
-            <p className="text-gray-700 leading-10 text-lg">
+            <p className="text-gray-700 dark:text-white leading-10 text-lg">
                 {phrases["aboutMe.description"]}
             </p>
         </section>

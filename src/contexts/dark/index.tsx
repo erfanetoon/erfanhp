@@ -14,7 +14,7 @@ const DarkContext = createContext<{
 }>(defaultValue);
 
 export const DarkProvider: FC<Props> = ({ children }) => {
-    const [isDark, setIsDark] = useState(false);
+    const [isDark, setIsDark] = useState(true);
 
     const handleChange = () => {
         setIsDark(!isDark);
