@@ -10,6 +10,7 @@ import "swiper/scss/navigation";
 import "swiper/scss/pagination";
 import "react-toastify/scss/main.scss";
 import "@styles/app.scss";
+import Script from "next/script";
 
 interface State {
     loading: boolean;
@@ -62,36 +63,59 @@ class App extends NextApp<Props, {}, State> {
         const { loading, routeChangeLoading } = this.state;
 
         return (
-            <ThemeProvider
-                global={{
-                    direction: locale === "en" ? "ltr" : "rtl",
-                    borderRadius: "rounded-2xl",
-                }}
-            >
-                <Provider>
-                    <Backdrop loading={loading} />
+            <>
+                <Script
+                    strategy="afterInteractive"
+                    src={`https://www.googletagmanager.com/gtag/js?id=G-PVWYNS3ZJJ`}
+                />
 
-                    <RouteChange loading={routeChangeLoading} />
+                <Script
+                    id="gtag-init"
+                    strategy="afterInteractive"
+                    dangerouslySetInnerHTML={{
+                        __html: `
+                            window.dataLayer = window.dataLayer || [];
+                            function gtag(){dataLayer.push(arguments);}
+                            gtag('js', new Date());
+                            gtag('config', 'G-PVWYNS3ZJJ', {
+                            page_path: window.location.pathname,
+                            });
+                        `,
+                    }}
+                />
 
-                    <ToastContainer
-                        position="bottom-left"
-                        autoClose={4000}
-                        theme="colored"
-                        className="custom-toast"
-                        rtl
-                        hideProgressBar
-                        newestOnTop
-                        closeOnClick
-                        pauseOnFocusLoss
-                        draggable
-                        pauseOnHover
-                    />
+                <ThemeProvider
+                    global={{
+                        direction: locale === "en" ? "ltr" : "rtl",
+                        borderRadius: "rounded-2xl",
+                    }}
+                >
+                    <Provider>
+                        <Backdrop loading={loading} />
 
-                    <Component {...pageProps} />
-                </Provider>
-            </ThemeProvider>
+                        <RouteChange loading={routeChangeLoading} />
+
+                        <ToastContainer
+                            position="bottom-left"
+                            autoClose={4000}
+                            theme="colored"
+                            className="custom-toast"
+                            rtl
+                            hideProgressBar
+                            newestOnTop
+                            closeOnClick
+                            pauseOnFocusLoss
+                            draggable
+                            pauseOnHover
+                        />
+
+                        <Component {...pageProps} />
+                    </Provider>
+                </ThemeProvider>
+            </>
         );
     }
 }
 
 export default App;
+

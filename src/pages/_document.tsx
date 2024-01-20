@@ -80,6 +80,10 @@ const Document = () => {
                     content="/icons/ms-icon-144x144.png"
                 />
                 <meta name="theme-color" content="#ffffff" />
+                <meta
+                    name="google-site-verification"
+                    content="JIbPru0B0mCWDPCqcaze0U-wreBS1zUAahGVBgLnQfA"
+                />
             </Head>
 
             <body>
@@ -92,3 +96,4 @@ const Document = () => {
 };
 
 export default Document;
+
