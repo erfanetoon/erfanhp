@@ -112,3 +112,4 @@ const FloatInfo = () => {
 };
 
 export default FloatInfo;
+

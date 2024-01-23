@@ -42,6 +42,7 @@ const PortfoliContainer = () => {
                     <a
                         key={portfolio.title}
                         href={portfolio.link}
+                        target="_blank"
                         className="block"
                     >
                         <article
@@ -54,7 +55,7 @@ const PortfoliContainer = () => {
                                 {portfolio.type}
                             </p>
 
-                            <a href={portfolio.link}>
+                            <a href={portfolio.link} target="_blank">
                                 <h3 className="font-bold text-3xl mb-4">
                                     {phrases[portfolio.title]}
                                 </h3>
@@ -81,3 +82,4 @@ const PortfoliContainer = () => {
 };
 
 export default PortfoliContainer;
+

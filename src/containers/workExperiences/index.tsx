@@ -39,7 +39,7 @@ const WorkExperiencesContainer = () => {
 
                         <div className="flex items-center gap-4 mb-4">
                             {experience.links.map((tag) => (
-                                <a key={tag.title} href={tag.link}>
+                                <a key={tag.title} href={tag.link}  target="_blank">
                                     <Button color={experience.color}>
                                         {phrases[tag.title]}
                                     </Button>

@@ -10,19 +10,19 @@ export const SkillItems = {
         },
         {
             title: "Javascript",
-            rating: 4,
+            rating: 5,
         },
         {
             title: "Typescript",
-            rating: 4,
+            rating: 5,
         },
         {
             title: "Nextjs",
-            rating: 4,
+            rating: 5,
         },
         {
             title: "Tailwind",
-            rating: 4,
+            rating: 5,
         },
         {
             title: "Bootstrap",
@@ -34,7 +34,7 @@ export const SkillItems = {
         },
         {
             title: "Material UI",
-            rating: 3,
+            rating: 4,
         },
         {
             title: "Sass",
