@@ -6,23 +6,23 @@ export const SkillItems = {
         },
         {
             title: "React",
-            rating: 5,
+            rating: 4,
         },
         {
             title: "Javascript",
-            rating: 5,
+            rating: 4,
         },
         {
             title: "Typescript",
-            rating: 5,
+            rating: 4,
         },
         {
             title: "Nextjs",
-            rating: 5,
+            rating: 4,
         },
         {
             title: "Tailwind",
-            rating: 5,
+            rating: 4,
         },
         {
             title: "Bootstrap",
@@ -30,11 +30,11 @@ export const SkillItems = {
         },
         {
             title: "Redux",
-            rating: 4,
+            rating: 3,
         },
         {
             title: "Material UI",
-            rating: 4,
+            rating: 3,
         },
         {
             title: "Sass",
@@ -53,11 +53,31 @@ export const SkillItems = {
             rating: 3,
         },
         {
+            title: "Mantine UI",
+            rating: 3,
+        },
+        {
+            title: "OpenLayers",
+            rating: 3,
+        },
+        {
+            title: "Vite",
+            rating: 3,
+        },
+        {
+            title: "ESLint/Prettier",
+            rating: 3,
+        },
+        {
             title: "Storybook",
             rating: 2,
         },
     ],
     backend: [
+        {
+            title: "Nestjs",
+            rating: 4,
+        },
         {
             title: "Nodejs",
             rating: 3,
@@ -67,23 +87,27 @@ export const SkillItems = {
             rating: 3,
         },
         {
-            title: "Nestjs",
+            title: "Fastify",
+            rating: 3,
+        },
+        {
+            title: "TypeORM",
+            rating: 3,
+        },
+        {
+            title: "MySQL",
+            rating: 3,
+        },
+        {
+            title: "Redis",
             rating: 3,
         },
         {
             title: "Graphql",
-            rating: 3,
+            rating: 2,
         },
         {
             title: "Mongodb",
-            rating: 2,
-        },
-        {
-            title: "MySQL",
-            rating: 2,
-        },
-        {
-            title: "TypeORM",
             rating: 2,
         },
         {
@@ -102,24 +126,21 @@ export const SkillItems = {
     master: [
         {
             title: "GIT",
-            rating: 4,
         },
-
         {
             title: "NPM",
-            rating: 4,
         },
         {
             title: "CI/CD",
-            rating: 3,
-        },
-        {
-            title: "Jest",
-            rating: 2,
         },
         {
             title: "Docker",
-            rating: 2,
+        },
+        {
+            title: "Scrum",
+        },
+        {
+            title: "Jest",
         },
     ],
     soft: [
@@ -146,4 +167,3 @@ export const SkillItems = {
         },
     ],
 };
-

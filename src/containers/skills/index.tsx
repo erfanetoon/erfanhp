@@ -21,20 +21,16 @@ const SkillsContainer = () => {
 
                 <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
                     {SkillItems.frontend.map((skill) => (
-                        <div
+                        <Chip
                             key={skill.title}
-                            className="flex items-center justify-between"
+                            size="xs"
+                            color="primary"
+                            variant="outlined"
                         >
                             <h3 className="font-medium text-lg">
                                 {skill.title}
                             </h3>
-
-                            <Rating
-                                value={skill.rating}
-                                className="bg-primary-200 border-primary-200"
-                                activeClassName="border-primary-500 bg-primary-500"
-                            />
-                        </div>
+                        </Chip>
                     ))}
                 </div>
             </section>
@@ -46,20 +42,16 @@ const SkillsContainer = () => {
 
                 <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
                     {SkillItems.backend.map((skill) => (
-                        <div
+                        <Chip
                             key={skill.title}
-                            className="flex items-center justify-between"
+                            size="xs"
+                            color="secondary"
+                            variant="outlined"
                         >
                             <h3 className="font-medium text-lg">
                                 {skill.title}
                             </h3>
-
-                            <Rating
-                                value={skill.rating}
-                                className="bg-secondary-200 border-secondary-200"
-                                activeClassName="border-secondary-500 bg-secondary-500"
-                            />
-                        </div>
+                        </Chip>
                     ))}
                 </div>
             </section>
@@ -71,20 +63,16 @@ const SkillsContainer = () => {
 
                 <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
                     {SkillItems.master.map((skill) => (
-                        <div
+                        <Chip
                             key={skill.title}
-                            className="flex items-center justify-between"
+                            size="xs"
+                            color="tertiary"
+                            variant="outlined"
                         >
                             <h3 className="font-medium text-lg">
                                 {skill.title}
                             </h3>
-
-                            <Rating
-                                value={skill.rating}
-                                className="bg-tertiary-200 border-tertiary-200"
-                                activeClassName="border-tertiary-500 bg-tertiary-500"
-                            />
-                        </div>
+                        </Chip>
                     ))}
                 </div>
             </section>
