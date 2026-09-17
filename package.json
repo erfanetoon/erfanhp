@@ -12,6 +12,7 @@
     "dependencies": {
         "@erfanetoon/react-tailwind-ui": "^1.5.2",
         "dayjs": "^1.11.7",
+        "dotenv": "^17.4.2",
         "jalaliday": "^2.3.0",
         "next": "^13.2.4",
         "react": "^18.2.0",
@@ -35,4 +36,3 @@
         "typescript": "^5.0.3"
     }
 }
-
