@@ -5,12 +5,12 @@ import Provider from "@contexts/provider";
 import type { AppContext, AppProps } from "next/app";
 import Backdrop from "@components/public/backdrop";
 import RouteChange from "@components/public/routeChange";
+import Script from "next/script";
 import "swiper/scss";
 import "swiper/scss/navigation";
 import "swiper/scss/pagination";
 import "react-toastify/scss/main.scss";
 import "@styles/app.scss";
-import Script from "next/script";
 
 interface State {
     loading: boolean;
@@ -59,7 +59,8 @@ class App extends NextApp<Props, {}, State> {
     }
 
     render() {
-        const { Component, pageProps, locale } = this.props;
+        const { Component, pageProps, router } = this.props;
+        const locale = (router.locale === "fa" ? "fa" : "en") as TLangs;
         const { loading, routeChangeLoading } = this.state;
 
         return (
@@ -118,4 +119,3 @@ class App extends NextApp<Props, {}, State> {
 }
 
 export default App;
-

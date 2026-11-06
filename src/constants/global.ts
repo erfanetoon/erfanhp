@@ -29,7 +29,7 @@ export const SocialNetworks: Array<{
     {
         title: "github",
         link: "https://github.com/erfanetoon",
-        color: "text-gray-500",
+        color: "text-ink dark:text-[#f6f1e8]",
         Icon: BsGithub,
     },
     {

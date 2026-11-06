@@ -10,12 +10,12 @@ const Backdrop: FC<Props> = ({ loading }) => {
         <div
             className={
                 loading
-                    ? "fixed w-screen h-screen bg-white z-50 transition-all duration-300"
+                    ? "fixed w-screen h-screen bg-paper dark:bg-[#110f0d] z-50 transition-all duration-300"
                     : "hidden transition-all duration-300"
             }
         >
             <div className="flex flex-col h-full items-center justify-center">
-                <VscLoading className="text-7xl text-primary-500 animate-spin" />
+                <VscLoading className="text-6xl text-copper-500 animate-spin" />
             </div>
         </div>
     );

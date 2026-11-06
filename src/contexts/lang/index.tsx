@@ -1,5 +1,7 @@
+import { readStoredLocale, storeLocale } from "@constants/preferences";
 import { useRouter } from "next/router";
-import { createContext, FC, ReactNode, useContext } from "react";
+import useIsomorphicLayoutEffect from "@utilities/useIsomorphicLayoutEffect";
+import { createContext, FC, ReactNode, useContext, useRef } from "react";
 import EnDefinitions from "./definitions/en";
 import FaDefinitions from "./definitions/fa";
 import type { ILangContext } from "./types";
@@ -15,7 +17,29 @@ const defaultValue: ILangContext = {
 const LangContext = createContext<ILangContext>(defaultValue);
 
 export const LangProvider: FC<Props> = ({ children }) => {
-    const { locale } = useRouter();
+    const router = useRouter();
+    const { locale } = router;
+    const restored = useRef(false);
+
+    useIsomorphicLayoutEffect(() => {
+        const nextLocale = locale === "fa" ? "fa" : "en";
+        document.documentElement.lang = nextLocale;
+        document.documentElement.dir = nextLocale === "fa" ? "rtl" : "ltr";
+
+        if (restored.current) {
+            storeLocale(nextLocale);
+            return;
+        }
+
+        restored.current = true;
+        const stored = readStoredLocale();
+        if (stored && stored !== nextLocale) {
+            router.replace(router.asPath, router.asPath, { locale: stored });
+            return;
+        }
+
+        storeLocale(nextLocale);
+    }, [locale, router]);
 
     return (
         <LangContext.Provider

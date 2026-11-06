@@ -10,14 +10,33 @@ module.exports = withTailwind({
         extend: {
             fontFamily: {
                 fa: ["IRANSans", "Arial", "sans-serif"],
-                en: ["OpenSans", "IRANSans", "Arial", "sans-serif"],
+                en: ["Manrope", "IRANSans", "Arial", "sans-serif"],
+                display: ["Fraunces", "IRANSans", "Georgia", "serif"],
                 "numeric-fa": [
                     "IRANSansFaNum",
                     "IRANSans",
                     "Arial",
                     "sans-serif",
                 ],
-                "numeric-en": ["OpenSans", "IRANSans", "Arial", "sans-serif"],
+                "numeric-en": ["Manrope", "IRANSans", "Arial", "sans-serif"],
+            },
+            colors: {
+                paper: "#f3eee4",
+                ink: "#171411",
+                copper: {
+                    50: "#fbf4ee",
+                    100: "#f4e4d4",
+                    300: "#e7a57a",
+                    500: "#c56a3a",
+                    700: "#8d4522",
+                },
+                moss: {
+                    500: "#1f6b56",
+                    700: "#14493b",
+                },
+            },
+            boxShadow: {
+                card: "0 24px 60px -36px rgba(23, 20, 17, 0.45)",
             },
         },
     },

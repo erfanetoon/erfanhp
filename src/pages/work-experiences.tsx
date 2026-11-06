@@ -9,9 +9,7 @@ const WorkExperiences = () => {
     return (
         <RootLayout>
             <Head>
-                <title>
-                    {phrases.title} - {phrases.workExperiences}
-                </title>
+                <title>{`${phrases.title} - ${phrases.workExperiences}`}</title>
             </Head>
 
             <WorkExperiencesContainer />

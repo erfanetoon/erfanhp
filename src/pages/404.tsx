@@ -1,26 +1,23 @@
 import { useLang } from "@contexts/lang";
-import { Button } from "@erfanetoon/react-tailwind-ui";
 import Link from "next/link";
 
 const NotFound = () => {
     const { phrases } = useLang();
 
     return (
-        <div className="app-container py-8">
-            <div className="bg-white shadow-sm rounded py-12 px-6 text-center">
-                <h3 className="font-bold text-xl mb-2">
-                    {phrases["404.title"]}
-                </h3>
-
-                <p className="text-gray-700 mb-8">
+        <div className="app-container flex min-h-screen items-center py-16">
+            <div className="surface mx-auto w-full max-w-xl rounded-[32px] px-6 py-14 text-center">
+                <p className="font-display text-6xl text-copper-500">404</p>
+                <h1 className="mt-4 font-display text-3xl">{phrases["404.title"]}</h1>
+                <p className="mt-3 text-ink/70 dark:text-white/70">
                     {phrases["404.description"]}
                 </p>
-
-                <div className="text-center">
-                    <Link href="/">
-                        <Button>{phrases["404.backToHome"]}</Button>
-                    </Link>
-                </div>
+                <Link
+                    href="/"
+                    className="mt-8 inline-flex rounded-full bg-ink px-5 py-3 text-sm font-semibold text-paper dark:bg-[#f6f1e8] dark:text-ink"
+                >
+                    {phrases["404.backToHome"]}
+                </Link>
             </div>
         </div>
     );

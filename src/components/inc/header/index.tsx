@@ -1,60 +1,107 @@
-import { useDark } from "@contexts/dark";
+import { storeLocale } from "@constants/preferences";
 import { useLang } from "@contexts/lang";
+import { useDark } from "@contexts/dark";
 import Link from "next/link";
-import { BsList, BsSun } from "react-icons/bs";
+import { useRouter } from "next/router";
+import { useState } from "react";
+import { BsMoon, BsSun } from "react-icons/bs";
+import { HiOutlineMenuAlt3, HiOutlineX } from "react-icons/hi";
 import { HeaderItems } from "./settings";
+
+/** Flip to true when the EN / فارسی switch should return to the header. */
+const showLanguageSwitch = false;
 
 const Header = () => {
     const { phrases } = useLang();
+    const { isDark, handleChange } = useDark();
+    const router = useRouter();
+    const [open, setOpen] = useState(false);
+    const nextLocale = router.locale === "fa" ? "en" : "fa";
 
-    const { handleChange } = useDark();
+    const isActive = (link: string) =>
+        link === "/" ? router.pathname === "/" : router.pathname.startsWith(link);
 
     return (
-        <div className="bg-white dark:bg-gray-700 dark:text-white p-4 flex items-center rounded-2xl">
-            <div className="block sm:hidden relative group">
-                <div className="h-12 w-12 rounded-full dark:bg-gray-800 bg-gray-100 dark:shadow-gray-700 flex items-center justify-center cursor-pointer">
-                    <BsList className="text-2xl dark:text-white" />
-                </div>
+        <div>
+            <div className="surface flex items-center gap-2 rounded-full px-2 py-2 sm:px-3">
+                <Link
+                    href="/"
+                    className="font-display hidden h-11 items-center px-3 text-lg sm:inline-flex"
+                >
+                    EH
+                </Link>
 
-                <div className="absolute w-40 top-full rounded-2xl p-2 shadow start-0 bg-white dark:bg-gray-700 dark:text-white opacity-0 -z-10 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 group-hover:z-auto">
+                <button
+                    type="button"
+                    className="inline-flex h-11 w-11 items-center justify-center rounded-full sm:hidden"
+                    aria-expanded={open}
+                    aria-label="Menu"
+                    onClick={() => setOpen((value) => !value)}
+                >
+                    {open ? (
+                        <HiOutlineX className="text-2xl" />
+                    ) : (
+                        <HiOutlineMenuAlt3 className="text-2xl" />
+                    )}
+                </button>
+
+                <nav className="hidden min-w-0 flex-1 items-center gap-1 sm:flex">
                     {HeaderItems.map((item) => (
                         <Link
                             key={item.title}
                             href={item.link}
-                            className="hover:bg-rose-500 hover:text-white transition-all duration-300 w-full text-gray-500 dark:text-gray-100 p-2 flex items-center gap-1 rounded-2xl"
+                            className={
+                                isActive(item.link)
+                                    ? "rounded-full bg-ink px-3 py-2 text-sm font-medium text-paper dark:bg-[#f6f1e8] dark:text-ink"
+                                    : "rounded-full px-3 py-2 text-sm font-medium text-ink transition hover:bg-black/5 dark:text-[#f6f1e8] dark:hover:bg-white/10"
+                            }
                         >
-                            <item.Icon className="text-3xl" />
-
-                            <div className="font-medium">
-                                {phrases[item.title]}
-                            </div>
+                            {phrases[item.title]}
                         </Link>
                     ))}
-                </div>
-            </div>
+                </nav>
 
-            <div className=" items-stretch w-full h-full gap-4 hidden sm:inline-flex">
-                {HeaderItems.map((item) => (
-                    <Link
-                        key={item.title}
-                        href={item.link}
-                        className="max-w-[104px] hover:bg-rose-500 hover:text-white transition-all duration-300 w-full text-gray-500 dark:text-gray-100 bg-gray-100 dark:bg-gray-800 p-2 flex flex-col items-center justify-center gap-1 rounded-2xl"
+                <div className="ms-auto flex items-center gap-1">
+                    {showLanguageSwitch ? (
+                        <Link
+                            href={router.asPath}
+                            locale={nextLocale}
+                            onClick={() => storeLocale(nextLocale)}
+                            className="inline-flex h-11 items-center rounded-full px-3 text-sm font-semibold"
+                        >
+                            {nextLocale === "fa" ? "فارسی" : "EN"}
+                        </Link>
+                    ) : null}
+
+                    <button
+                        type="button"
+                        onClick={handleChange}
+                        className="inline-flex h-11 w-11 items-center justify-center rounded-full bg-black/5 dark:bg-white/10"
+                        aria-label={isDark ? "Light mode" : "Dark mode"}
                     >
-                        <item.Icon className="text-3xl" />
-
-                        <div className="font-medium">{phrases[item.title]}</div>
-                    </Link>
-                ))}
-            </div>
-
-            <div className="ms-auto">
-                <div
-                    className="h-12 w-12 rounded-full dark:bg-gray-800 bg-gray-100 dark:shadow-gray-700 flex items-center justify-center cursor-pointer"
-                    onClick={handleChange}
-                >
-                    <BsSun className="text-2xl dark:text-white" />
+                        {isDark ? <BsSun /> : <BsMoon />}
+                    </button>
                 </div>
             </div>
+
+            {open ? (
+                <nav className="surface mt-2 grid gap-1 rounded-3xl p-2 sm:hidden">
+                    {HeaderItems.map((item) => (
+                        <Link
+                            key={item.title}
+                            href={item.link}
+                            onClick={() => setOpen(false)}
+                            className={
+                                isActive(item.link)
+                                    ? "rounded-2xl bg-ink px-4 py-3 font-medium text-paper dark:bg-[#f6f1e8] dark:text-ink"
+                                    : "rounded-2xl px-4 py-3 font-medium"
+                            }
+                        >
+                            {phrases[item.title]}
+                        </Link>
+                    ))}
+                </nav>
+            ) : null}
         </div>
     );
 };

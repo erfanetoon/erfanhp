@@ -1,37 +1,37 @@
 const FaDefinitions: Record<TWords | TLangs, string> = {
     title: "عرفان حسین پور",
     fullName: "عرفان حسین پور",
-    myJobTitle: "برنامه نویس وب",
+    myJobTitle: "توسعه‌دهنده فول‌استک",
 
     emailText: "ایمیل",
     phoneText: "شماره تماس",
     age: "20 مهر 1377",
-    ageText: "سن",
-    location: "ایران، تهران",
+    ageText: "تاریخ تولد",
+    location: "تهران، ایران",
     locationText: "محل زندگی",
 
     aboutMe: "درباره من",
     "aboutMe.description":
-        "سلام! من یک توسعه دهنده فرانت‌اند با علاقه به ایجاد وب‌سایت‌های دیدنی و جذاب هستم. از تبدیل ایده‌های طراحی به واقعیت با استفاده از HTML، CSS، JavaScript و TypeScript لذت می‌برم. تاکنون در پروژه‌های مختلفی کار کرده‌ام که در آنها با تیم‌ها همکاری کرده‌ام تا وب‌سایت‌هایی را بسازیم که نه تنها کارآمد، بلکه ظاهری جذاب نیز داشته باشند. من در استفاده از ابزارهایی مانند React و Next.js تخصص دارم. اگر به دنبال یک فرد توانمند و علاقمند به ایجاد وب‌سایت‌های جذاب و کاربرپسند هستید، خوشحال می‌شوم که با هم در ارتباط باشیم!",
+        "عرفان حسین‌پور هستم، توسعه‌دهنده فول‌استک و ساکن تهران. بیشتر از شش سال است اپلیکیشن وب را از طراحی API و مدل داده تا رابط کاربر و مسیر انتشار خودم جلو می‌برم.",
     home: "خانه",
     tools: "ابزارها",
-    skills: "مهارت ها",
+    skills: "مهارت‌ها",
     workExperiences: "سوابق کاری",
-    portfolio: "نمونه کارها",
-    whatIDo: "کارهایی که انجام میدم!",
-    "whatIDo.item1.title": "Frontend",
+    portfolio: "نمونه‌کارها",
+    whatIDo: "کارهایی که انجام می‌دهم",
+    "whatIDo.item1.title": "فرانت‌اند",
     "whatIDo.item1.description":
-        "ماهر در ایجاد کد React، Next.js، Javascript، و Typescript ساختارمند برای ایجاد رابط کاربری دیدنی و واکنش‌پذیر.",
-    "whatIDo.item2.title": "Backend",
+        "رابط کاربری را با React، Next.js، JavaScript و TypeScript می‌سازم؛ ساختارمند، واکنش‌گرا و قابل استفاده.",
+    "whatIDo.item2.title": "بک‌اند",
     "whatIDo.item2.description":
-        "تسلط قوی بر Node.js، Express، و Nest.js برای توسعه عملکردها و API های پویا و تعاملی در زمینه بک‌اند.",
-    fullTime: "تمام وقت",
-    partTime: "پاره وقت",
+        "API و سرویس را با Node.js، Express و NestJS می‌نویسم؛ پویا، قابل اتصال و آماده استفاده در محصول.",
+    fullTime: "تمام‌وقت",
+    partTime: "پاره‌وقت",
     remote: "دورکاری",
 
-    github: "گیت هاب",
+    github: "گیت‌هاب",
     linkedin: "لینکدین",
-    stackOverflow: "استک اورفلو",
+    stackOverflow: "استک‌اورفلو",
     telegram: "تلگرام",
 
     en: "English",
@@ -67,12 +67,11 @@ const FaDefinitions: Record<TWords | TLangs, string> = {
     aryanaDesignDuration: "شهریور 1398 - بهمن 1399",
     freelanceDuration: "تیر 1396 - مهر 1398",
 
-    "404.title": "صفحه مورد نظر یافت نشد!",
-    "404.description":
-        "با بازگشت به صفحه اصلی میتوانید صفحات دیگر وب سایت را بازدید نمایید",
+    "404.title": "این صفحه پیدا نشد",
+    "404.description": "به صفحه اصلی برگردید و بقیه سایت را ببینید.",
     "404.backToHome": "بازگشت به صفحه اصلی",
-    "500.title": "در حال حاظر در دسترس نمی باشد",
-    "500.description": "با تشکر از صبوری شما به زودی باز خواهیم گشت",
+    "500.title": "سایت موقتاً در دسترس نیست",
+    "500.description": "ممنون که صبر می‌کنید. به‌زودی برمی‌گردیم.",
 };
 
 export default FaDefinitions;

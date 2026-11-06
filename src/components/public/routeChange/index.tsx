@@ -15,7 +15,7 @@ const RouteChange: FC<Props> = ({ loading }) => {
             }
         >
             <div className="flex flex-col h-full items-center justify-center">
-                <VscLoading className="text-7xl text-primary-500 animate-spin" />
+                <VscLoading className="text-6xl text-copper-500 animate-spin" />
             </div>
         </div>
     );

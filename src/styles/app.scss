@@ -6,3 +6,32 @@
 
 @use "components/toast";
 
+.site-bg {
+    color: #171411;
+    background-color: #f3eee4;
+    background-image:
+        radial-gradient(980px 420px at -10% -10%, rgba(197, 106, 58, 0.18), transparent 58%),
+        radial-gradient(820px 380px at 110% -8%, rgba(31, 107, 86, 0.14), transparent 52%);
+}
+
+.dark.site-bg,
+.dark .site-bg {
+    color: #f6f1e8;
+    background-color: #110f0d;
+    background-image:
+        radial-gradient(900px 420px at -8% -12%, rgba(197, 106, 58, 0.22), transparent 56%),
+        radial-gradient(760px 360px at 108% -6%, rgba(70, 130, 110, 0.16), transparent 50%);
+}
+
+.surface {
+    background: rgba(255, 252, 247, 0.86);
+    border: 1px solid rgba(23, 20, 17, 0.08);
+    box-shadow: 0 24px 60px -36px rgba(23, 20, 17, 0.45);
+}
+
+.dark .surface {
+    background: rgba(28, 25, 22, 0.9);
+    border-color: rgba(246, 241, 232, 0.08);
+    box-shadow: 0 24px 60px -36px rgba(0, 0, 0, 0.7);
+}
+

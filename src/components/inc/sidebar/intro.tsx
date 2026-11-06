@@ -6,35 +6,30 @@ const Intro = () => {
     const { phrases } = useLang();
 
     return (
-        <>
-            <h1 className="text-3xl font-medium mb-2 dark:text-white">
-                {phrases.fullName}
-            </h1>
-
-            <h2 className="mb-6 text-lg text-gray-500 dark:text-gray-300">
+        <div className="text-center">
+            <p className="mb-2 text-[11px] font-semibold uppercase tracking-[0.22em] text-copper-500">
                 {phrases.myJobTitle}
-            </h2>
+            </p>
 
-            <ul className="flex items-center justify-center">
-                {SocialNetworks.map((item, i) => (
-                    <li key={i}>
+            <h1 className="font-display text-3xl leading-tight">{phrases.fullName}</h1>
+
+            <ul className="mt-5 flex items-center justify-center gap-2">
+                {SocialNetworks.map((item) => (
+                    <li key={item.title}>
                         <a
                             href={item.link}
                             target="_blank"
-                            className="inline-block"
+                            rel="noreferrer"
+                            aria-label={phrases[item.title]}
+                            className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-black/10 transition hover:-translate-y-0.5 hover:border-copper-500 dark:border-white/15"
                         >
-                            <div className="w-11 h-11 flex items-center justify-center bg-gray-100 dark:bg-gray-800 mx-1 rounded-2xl">
-                                <item.Icon
-                                    className={twMerge("text-2xl", item.color)}
-                                />
-                            </div>
+                            <item.Icon className={twMerge("text-lg", item.color)} />
                         </a>
                     </li>
                 ))}
             </ul>
-        </>
+        </div>
     );
 };
 
 export default Intro;
-

@@ -9,9 +9,7 @@ const Portfolio = () => {
     return (
         <RootLayout>
             <Head>
-                <title>
-                    {phrases.title} - {phrases.portfolio}
-                </title>
+                <title>{`${phrases.title} - ${phrases.portfolio}`}</title>
             </Head>
 
             <PortfoliContainer />

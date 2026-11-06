@@ -9,9 +9,7 @@ const Home = () => {
     return (
         <RootLayout>
             <Head>
-                <title>
-                    {phrases.title} - {phrases.myJobTitle}
-                </title>
+                <title>{`${phrases.title} - ${phrases.myJobTitle}`}</title>
             </Head>
 
             <HomeContainer />

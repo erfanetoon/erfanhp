@@ -9,8 +9,15 @@ body {
 }
 
 body {
-    @apply bg-gray-50 overflow-x-hidden min-h-screen;
-    font-size: 0.875rem !important;
+    @apply min-h-screen antialiased;
+    overflow-x: clip;
+    font-size: 16px;
+    text-rendering: optimizeLegibility;
+    background-color: #f3eee4;
+}
+
+html.dark body {
+    background-color: #110f0d;
 }
 
 html:lang(fa) body {

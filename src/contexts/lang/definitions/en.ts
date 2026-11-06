@@ -1,18 +1,18 @@
 const EnDefinitions: Record<TWords | TLangs, string> = {
     title: "Erfan Hosseinpoor",
     fullName: "Erfan Hosseinpoor",
-    myJobTitle: "Frontend Developer",
+    myJobTitle: "Full Stack Developer",
 
     emailText: "Email",
     phoneText: "Phone",
     age: "October 12, 1998",
-    ageText: "Age",
+    ageText: "Born",
     location: "Tehran, Iran",
     locationText: "Location",
 
     aboutMe: "About Me",
     "aboutMe.description":
-        "I'm a Frontend Developer with a love for making websites look and feel awesome. I enjoy turning design ideas into reality using HTML, CSS, Javascript and Typescript. I'm all about creating user-friendly experiences that people enjoy navigating. I've worked on various projects where I've collaborated with teams to build websites that are not only functional but also visually appealing. I specialize in using tools like React and Nextjs to make websites responsive and interactive.",
+        "I am Erfan Hosseinpoor, a full-stack developer in Tehran. For more than six years I have owned production web applications from API design and data modeling through the interface and release.",
     home: "Home",
     tools: "Tools",
     skills: "Skills",
