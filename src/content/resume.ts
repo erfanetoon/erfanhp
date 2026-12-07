@@ -55,6 +55,29 @@ const projectsMeta: Pick<
     "slug" | "image" | "host" | "href" | "tags"
 >[] = [
     {
+        slug: "keestee",
+        image: "/images/portfolio/keestee.png",
+        host: "keestee.com",
+        href: "https://keestee.com",
+        tags: ["TypeScript", "React", "Next.js"],
+    },
+    {
+        slug: "avaexpress",
+        image: "/images/portfolio/avaexpress.png",
+        host: "avaexpress.ir",
+        href: "https://avaexpress.ir",
+        tags: [
+            "Turborepo",
+            "Next.js",
+            "Zustand",
+            "NestJS",
+            "Fastify",
+            "PostgreSQL",
+            "Mikro-ORM",
+            "Redis",
+        ],
+    },
+    {
         slug: "abrvand",
         image: "/images/portfolio/abrvand.png",
         host: "abrvand.ir",
@@ -73,7 +96,14 @@ const projectsMeta: Pick<
         image: "/images/portfolio/koja.png",
         host: "koja.co",
         href: "https://koja.co",
-        tags: ["React", "Next.js", "Mantine UI", "Tailwind", "OpenLayers", "PWA"],
+        tags: [
+            "React",
+            "Next.js",
+            "Mantine UI",
+            "Tailwind",
+            "OpenLayers",
+            "PWA",
+        ],
     },
     {
         slug: "karan",
@@ -106,7 +136,8 @@ const projectsMeta: Pick<
 ];
 
 const en: ResumeCopy = {
-    headline: "I take a product from the data model to the screen, and leave it running.",
+    headline:
+        "I take a product from the data model to the screen, and leave it running.",
     about: [
         "I am Erfan Hosseinpoor, a full-stack developer in Tehran. For more than six years I have owned production web applications end to end: API design, database modeling, the interface, and the CI/CD that ships them.",
         "Right now I build Avaexpress, a logistics platform. The services are NestJS and Fastify on PostgreSQL, Mikro-ORM, and Redis, packaged in a Turborepo with four operational panels in Next.js, React, Zustand, Material UI, and Tailwind. I also designed the company infrastructure on ESXi and pfSense, and put centralized logs on Elasticsearch.",
@@ -142,8 +173,14 @@ const en: ResumeCopy = {
     ],
     stats: [
         { value: "6+", label: "Years shipping production software" },
-        { value: "Full stack", label: "From the API and data model to the interface" },
-        { value: "Product", label: "Web apps, services, and cloud in production" },
+        {
+            value: "Full stack",
+            label: "From the API and data model to the interface",
+        },
+        {
+            value: "Product",
+            label: "Web apps, services, and cloud in production",
+        },
         { value: "JS / TS", label: "The languages I write in every day" },
     ],
     languages: [
@@ -153,10 +190,33 @@ const en: ResumeCopy = {
     ],
     experiences: [
         {
-            company: "Avaexpress",
-            role: "Full Stack Developer",
+            company: "Rastano",
+            role: "Senior Full Stack Developer",
             type: "Full-time",
-            duration: "Jun 2026 — Present · Tehran",
+            duration: "Nov 2026 — Present · Full-time · Tehran",
+            highlights: [
+                "Led the refactor and redesign of the Keestee application, modernizing the codebase with TypeScript, React and Next.js, improving maintainability, performance and the overall user experience.",
+                "Designed and built a centralized SSO (single sign-on) login application, giving users secure, unified authentication across multiple internal systems.",
+                "Developed a Human Resource Management application covering core HR workflows, with a NestJS/Node.js backend, a React frontend and a well-structured database design.",
+                "Owned architecture decisions across the full stack, from API design and data modeling to deployment with Docker.",
+            ],
+            tags: [
+                "Turborepo",
+                "Next.js",
+                "Shadcn",
+                "NestJS",
+                "Fastify",
+                "PostgreSQL",
+                "Prisma",
+                "Redis",
+            ],
+            links: [{ label: "Keestee", href: "https://keestee.com" }],
+        },
+        {
+            company: "Avaexpress",
+            role: "Technical Team Lead",
+            type: "Full-time",
+            duration: "Jun 2026 — Oct 2026 · Full-time · Tehran",
             highlights: [
                 "Architected and deployed a logistics platform on Turborepo, with shared packages across backend and frontend.",
                 "Designed NestJS and Fastify microservices on PostgreSQL, Mikro-ORM, and Redis for high-throughput operations.",
@@ -176,14 +236,14 @@ const en: ResumeCopy = {
                 "Redis",
                 "Elasticsearch",
             ],
-            links: [],
+            links: [{ label: "Avaexpress", href: "https://avaexpress.ir" }],
         },
         {
             company: "SmartPath",
             role: "Full Stack Developer",
             type: "Full-time and part-time",
             duration:
-                "Dec 2025 — Apr 2026 · Full-time  ·  Mar 2023 — Nov 2025 · Part-time · Tehran",
+                "Dec 2025 — Apr 2026 · Full-time  ·  Apr 2023 — Nov 2025 · Part-time · Tehran",
             highlights: [
                 "Architected core features for an OpenStack cloud platform and cut feature delivery time by 40% with modular microservices.",
                 "Integrated Ceph object storage with S3-compatible APIs for enterprise file management.",
@@ -234,7 +294,14 @@ const en: ResumeCopy = {
                 "Built a resume builder from scratch with React components, adopted by 1,000+ users within 3 months.",
                 "Led the migration from Next.js 8 to 10 with ISR and image optimization, reducing build times by 40%.",
             ],
-            tags: ["React", "Next.js", "Material UI", "Redux", "Tailwind", "Storybook"],
+            tags: [
+                "React",
+                "Next.js",
+                "Material UI",
+                "Redux",
+                "Tailwind",
+                "Storybook",
+            ],
             links: [{ label: "Karan", href: "https://karan.ir" }],
         },
         {
@@ -254,6 +321,22 @@ const en: ResumeCopy = {
     projects: [
         {
             ...projectsMeta[0],
+            title: "Keestee",
+            role: "Senior Full Stack Developer",
+            context: "Rastano",
+            description:
+                "Application refactor and redesign at Rastano. I modernized the codebase with TypeScript, React, and Next.js to improve maintainability, performance, and the user experience.",
+        },
+        {
+            ...projectsMeta[1],
+            title: "AvaExpress",
+            role: "Technical Team Lead",
+            context: "Logistics platform",
+            description:
+                "Logistics platform built on Turborepo, with NestJS and Fastify microservices, PostgreSQL, Redis, and four administrative and operational panels built with Next.js, React, and Zustand.",
+        },
+        {
+            ...projectsMeta[2],
             title: "Abrvand",
             role: "Full Stack Developer",
             context: "SmartPath",
@@ -261,7 +344,7 @@ const en: ResumeCopy = {
                 "Cloud platform for infrastructure automation. I built the dashboards and high-throughput Fastify APIs, with Redis caching, Couchbase, and Ceph storage behind an S3-compatible API.",
         },
         {
-            ...projectsMeta[1],
+            ...projectsMeta[3],
             title: "Koja",
             role: "Frontend Developer",
             context: "Faradid Payesh",
@@ -269,7 +352,7 @@ const en: ResumeCopy = {
                 "Real-time GPS tracking and fleet management PWA. Live vehicles and assets, route history, and operational workflows, built with React, Mantine UI, Tailwind, and OpenLayers.",
         },
         {
-            ...projectsMeta[2],
+            ...projectsMeta[4],
             title: "Karan",
             role: "Frontend Developer",
             context: "Job platform",
@@ -277,7 +360,7 @@ const en: ResumeCopy = {
                 "Job-seeker and employer platform with a resume builder, job listings, and application management. More than 50,000 registered users, and the resume builder reached 1,000 people in its first three months.",
         },
         {
-            ...projectsMeta[3],
+            ...projectsMeta[5],
             title: "Winca",
             role: "Full Stack Developer",
             context: "Product",
@@ -285,7 +368,7 @@ const en: ResumeCopy = {
                 "Full-stack product I took from the roadmap to release: React and Next.js on the front, NestJS, MySQL, and TypeORM on the back, with JWT authentication and role-based access.",
         },
         {
-            ...projectsMeta[4],
+            ...projectsMeta[6],
             title: "React Tailwind UI",
             role: "Maintainer",
             context: "Open source",
@@ -293,7 +376,7 @@ const en: ResumeCopy = {
                 "Open-source React component library of accessible, composable UI on Tailwind CSS and Floating UI. Published as @erfanetoon/react-tailwind-ui on npm.",
         },
         {
-            ...projectsMeta[5],
+            ...projectsMeta[7],
             title: "Soccer Prediction",
             role: "Full Stack Developer",
             context: "Freelance",
@@ -391,7 +474,8 @@ const en: ResumeCopy = {
 };
 
 const fa: ResumeCopy = {
-    headline: "محصول را از مدل داده تا صفحه می‌برم و در محیط واقعی تحویل می‌دهم.",
+    headline:
+        "محصول را از مدل داده تا صفحه می‌برم و در محیط واقعی تحویل می‌دهم.",
     about: [
         "عرفان حسین‌پور هستم، توسعه‌دهنده فول‌استک و ساکن تهران. بیشتر از شش سال است اپلیکیشن وب را از طراحی API و مدل داده تا رابط کاربر و مسیر CI/CD خودم جلو می‌برم.",
         "الان روی آوااکسپرس کار می‌کنم؛ یک پلتفرم لجستیک. سرویس‌ها با NestJS و Fastify روی PostgreSQL، Mikro-ORM و Redis نوشته شده‌اند و داخل Turborepo، کنار چهار پنل عملیاتی با Next.js، React، Zustand، Material UI و Tailwind قرار دارند. زیرساخت شرکت را با ESXi و pfSense چیدم و لاگ‌ها را در Elasticsearch متمرکز کردم.",
@@ -438,10 +522,33 @@ const fa: ResumeCopy = {
     ],
     experiences: [
         {
+            company: "رستانو",
+            role: "برنامه نویس ارشد فول استک",
+            type: "تمام وقت",
+            duration: "آبان 1405 — الان · تهران",
+            highlights: [
+                "رهبری بازنویسی و طراحی مجدد اپلیکیشن Keestee و نوسازی کدبیس با TypeScript، React و Next.js، با هدف بهبود قابلیت نگهداری، عملکرد و تجربه کاربری.",
+                "طراحی و توسعه اپلیکیشن مرکزی ورود یکپارچه (SSO) برای فراهم‌کردن احراز هویت امن و یکپارچه کاربران در سامانه‌های داخلی سازمان.",
+                "توسعه اپلیکیشن مدیریت منابع انسانی با پوشش فرایندهای اصلی HR، شامل بک‌اند NestJS/Node.js، فرانت‌اند React و طراحی پایگاه داده اصولی.",
+                "مسئولیت تصمیم‌های معماری در کل پشته نرم‌افزاری، از طراحی API و مدل‌سازی داده تا استقرار با Docker.",
+            ],
+            tags: [
+                "Turborepo",
+                "Next.js",
+                "Shadcn",
+                "NestJS",
+                "Fastify",
+                "PostgreSQL",
+                "Prisma",
+                "Redis",
+            ],
+            links: [{ label: "کیستی", href: "https://keestee.com" }],
+        },
+        {
             company: "آوااکسپرس",
-            role: "توسعه‌دهنده فول‌استک",
+            role: "تکنیکال تیم لید",
             type: "تمام‌وقت",
-            duration: "خرداد ۱۴۰۵ — اکنون · تهران",
+            duration: "خرداد 1405 — آبان 1405 · تهران",
             highlights: [
                 "پلتفرم لجستیک را روی Turborepo بالا آوردم، با پکیج‌های مشترک بین بک‌اند و فرانت‌اند.",
                 "میکروسرویس‌های NestJS و Fastify را با PostgreSQL، Mikro-ORM و Redis برای کار پرترافیک طراحی کردم.",
@@ -461,7 +568,7 @@ const fa: ResumeCopy = {
                 "Redis",
                 "Elasticsearch",
             ],
-            links: [],
+            links: [{ label: "آوا اکسپرس", href: "https://avaexpress.ir" }],
         },
         {
             company: "مسیر هوشمند",
@@ -519,7 +626,14 @@ const fa: ResumeCopy = {
                 "رزومه‌ساز را از صفر و با کامپوننت‌های React ساختم؛ در سه ماه اول بیش از هزار نفر از آن استفاده کردند.",
                 "مهاجرت از Next.js ۸ به ۱۰ را انجام دادم، با ISR و بهینه‌سازی تصویر، و زمان بیلد حدود ۴۰ درصد کم شد.",
             ],
-            tags: ["React", "Next.js", "Material UI", "Redux", "Tailwind", "Storybook"],
+            tags: [
+                "React",
+                "Next.js",
+                "Material UI",
+                "Redux",
+                "Tailwind",
+                "Storybook",
+            ],
             links: [{ label: "کاران", href: "https://karan.ir" }],
         },
         {
@@ -539,6 +653,22 @@ const fa: ResumeCopy = {
     projects: [
         {
             ...projectsMeta[0],
+            title: "کیستی",
+            role: "توسعه‌دهنده ارشد فول‌استک",
+            context: "رستانو",
+            description:
+                "بازنویسی و بازطراحی اپلیکیشن کیستی در رستانو. کدبیس را با TypeScript، React و Next.js به‌روز کردم تا نگهداری، عملکرد و تجربه کاربری بهبود پیدا کند.",
+        },
+        {
+            ...projectsMeta[1],
+            title: "آوا اکسپرس",
+            role: "رهبر تیم فنی",
+            context: "پلتفرم لجستیک",
+            description:
+                "پلتفرم لجستیک بر پایه Turborepo، با میکروسرویس‌های NestJS و Fastify، پایگاه داده PostgreSQL، کش Redis و چهار پنل مدیریتی و عملیاتی با Next.js، React و Zustand.",
+        },
+        {
+            ...projectsMeta[2],
             title: "ابروند",
             role: "توسعه‌دهنده فول‌استک",
             context: "مسیر هوشمند",
@@ -546,7 +676,7 @@ const fa: ResumeCopy = {
                 "پلتفرم ابری برای خودکار کردن زیرساخت. داشبوردها و APIهای Fastify با کش Redis و Couchbase را ساختم؛ ذخیره‌سازی Ceph پشت API سازگار با S3 است.",
         },
         {
-            ...projectsMeta[1],
+            ...projectsMeta[3],
             title: "کجا",
             role: "توسعه‌دهنده فرانت‌اند",
             context: "فرادید پایش",
@@ -554,7 +684,7 @@ const fa: ResumeCopy = {
                 "وب‌اپ ردیابی GPS و مدیریت ناوگان. خودرو و دارایی را زنده نشان می‌دهد، تاریخچه مسیر دارد و گردش کار عملیاتی را با React، Mantine UI، Tailwind و OpenLayers پوشش می‌دهد.",
         },
         {
-            ...projectsMeta[2],
+            ...projectsMeta[4],
             title: "کاران",
             role: "توسعه‌دهنده فرانت‌اند",
             context: "پلتفرم کاریابی",
@@ -562,7 +692,7 @@ const fa: ResumeCopy = {
                 "پلتفرم کارجو و کارفرما با رزومه‌ساز، فهرست آگهی و مدیریت درخواست. بیش از پنجاه‌هزار کاربر ثبت‌نام‌شده دارد و رزومه‌ساز در سه ماه اول به بیش از هزار نفر رسید.",
         },
         {
-            ...projectsMeta[3],
+            ...projectsMeta[5],
             title: "وینکا",
             role: "توسعه‌دهنده فول‌استک",
             context: "محصول",
@@ -570,7 +700,7 @@ const fa: ResumeCopy = {
                 "محصولی که از نقشه راه تا انتشار با من بود. فرانت با React و Next.js، بک‌اند با NestJS و MySQL و TypeORM، به همراه ورود با JWT و دسترسی بر اساس نقش.",
         },
         {
-            ...projectsMeta[4],
+            ...projectsMeta[6],
             title: "React Tailwind UI",
             role: "نگهدارنده",
             context: "متن‌باز",
@@ -578,7 +708,7 @@ const fa: ResumeCopy = {
                 "کتابخانه متن‌باز کامپوننت React؛ قطعات در دسترس و قابل ترکیب روی Tailwind CSS و Floating UI. روی npm با نام @erfanetoon/react-tailwind-ui منتشر شده است.",
         },
         {
-            ...projectsMeta[5],
+            ...projectsMeta[7],
             title: "پیش‌بینی فوتبال",
             role: "توسعه‌دهنده فول‌استک",
             context: "فریلنسر",
