@@ -1,7 +1,7 @@
 const FaDefinitions: Record<TWords | TLangs, string> = {
     title: "عرفان حسین پور",
     fullName: "عرفان حسین پور",
-    myJobTitle: "توسعه‌دهنده فول‌استک",
+    myJobTitle: "توسعه‌دهنده ارشد فول‌استک / رهبر تیم فنی",
 
     emailText: "ایمیل",
     phoneText: "شماره تماس",
@@ -12,7 +12,7 @@ const FaDefinitions: Record<TWords | TLangs, string> = {
 
     aboutMe: "درباره من",
     "aboutMe.description":
-        "عرفان حسین‌پور هستم، توسعه‌دهنده فول‌استک و ساکن تهران. بیشتر از شش سال است اپلیکیشن وب را از طراحی API و مدل داده تا رابط کاربر و مسیر انتشار خودم جلو می‌برم.",
+        "عرفان حسین‌پور هستم، توسعه‌دهنده فول‌استک و ساکن تهران. بیشتر از هفت سال است اپلیکیشن وب را از طراحی API و مدل داده تا رابط کاربر و مسیر انتشار خودم جلو می‌برم.",
     home: "خانه",
     tools: "ابزارها",
     skills: "مهارت‌ها",
@@ -59,9 +59,9 @@ const FaDefinitions: Record<TWords | TLangs, string> = {
     irpishbiniV2: "پیشبینی مسابقات فوتبال V2",
     tailwindUiComponents: "Tailwind UI Components",
 
-    faradidDuration: "آبان 1401 - الان",
+    faradidDuration: "آبان ۱۴۰۱ - آبان ۱۴۰۴",
     wincaDuration: "تیر 1397 - الان",
-    smartpathDuration: "اردیبهشت 1402 - الان",
+    smartpathDuration: "فروردین ۱۴۰۲ - آبان ۱۴۰۴ (پاره‌وقت)؛ آذر ۱۴۰۴ - فروردین ۱۴۰۵ (تمام‌وقت)",
     karanDuration: "بهمن 1399 - آبان 1401",
     maktabSharifDuration: "بهمن 1399 - مرداد 1400",
     aryanaDesignDuration: "شهریور 1398 - بهمن 1399",

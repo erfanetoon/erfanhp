@@ -1,7 +1,7 @@
 const EnDefinitions: Record<TWords | TLangs, string> = {
     title: "Erfan Hosseinpoor",
     fullName: "Erfan Hosseinpoor",
-    myJobTitle: "Full Stack Developer",
+    myJobTitle: "Senior Full Stack Developer / Technical Team Lead",
 
     emailText: "Email",
     phoneText: "Phone",
@@ -12,7 +12,7 @@ const EnDefinitions: Record<TWords | TLangs, string> = {
 
     aboutMe: "About Me",
     "aboutMe.description":
-        "I am Erfan Hosseinpoor, a full-stack developer in Tehran. For more than six years I have owned production web applications from API design and data modeling through the interface and release.",
+        "I am Erfan Hosseinpoor, a full-stack developer in Tehran. For more than seven years I have owned production web applications from API design and data modeling through the interface and release.",
     home: "Home",
     tools: "Tools",
     skills: "Skills",
@@ -59,9 +59,9 @@ const EnDefinitions: Record<TWords | TLangs, string> = {
     irpishbiniV2: "Soccer Prediction V2",
     tailwindUiComponents: "Tailwind UI Components",
 
-    faradidDuration: "Nov 2022 - Present",
+    faradidDuration: "Nov 2022 - Nov 2025",
     wincaDuration: "Jul 2018 - Present",
-    smartpathDuration: "Apr 2023 - Present",
+    smartpathDuration: "Apr 2023 - Nov 2025 (Part-time); Dec 2025 - Apr 2026 (Full-time)",
     karanDuration: "Feb 2021 - Nov 2022",
     maktabSharifDuration: "Feb 2021 - Jul 2021",
     aryanaDesignDuration: "Sep 2019 - Feb 2021",

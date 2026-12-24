@@ -139,8 +139,8 @@ const en: ResumeCopy = {
     headline:
         "I take a product from the data model to the screen, and leave it running.",
     about: [
-        "I am Erfan Hosseinpoor, a full-stack developer in Tehran. For more than six years I have owned production web applications end to end: API design, database modeling, the interface, and the CI/CD that ships them.",
-        "Right now I build Avaexpress, a logistics platform. The services are NestJS and Fastify on PostgreSQL, Mikro-ORM, and Redis, packaged in a Turborepo with four operational panels in Next.js, React, Zustand, Material UI, and Tailwind. I also designed the company infrastructure on ESXi and pfSense, and put centralized logs on Elasticsearch.",
+        "I am Erfan Hosseinpoor, a full-stack developer in Tehran. For more than seven years I have owned production web applications end to end: API design, database modeling, the interface, and the CI/CD that ships them.",
+        "I am currently a Senior Full Stack Developer at Rastano, where I refactor and redesign Keestee, build centralized SSO and HR management applications, and own architecture from API design and data modeling to Docker deployment. Previously, I led the technical team at Avaexpress, a logistics platform. The services used NestJS and Fastify on PostgreSQL, Mikro-ORM, and Redis, packaged in a Turborepo with four operational panels in Next.js, React, Zustand, Material UI, and Tailwind. I also designed the company infrastructure on ESXi and pfSense, and put centralized logs on Elasticsearch.",
         "Before that I worked on SmartPath, an OpenStack cloud: Ceph object storage with S3-compatible APIs, a live monitoring dashboard in React and Redux, and five microservices. At Faradid I built Koja, a GPS tracking PWA on OpenLayers and WebSockets for more than 1,000 daily users, and led the frontend of three tracking products. At Karan I kept a job platform with 50,000+ registered users, wrote the resume builder, and moved the app from Next.js 8 to 10. At Aryana I built the LMS frontend and a company site that scored above 90 on Lighthouse.",
         "The languages I write every day are JavaScript and TypeScript. Claude and Cursor are part of that work, from architecture through code. I studied computer engineering at Azad University in Tehran. Persian is my first language, I work in English, and I speak Azerbaijani.",
     ],
@@ -172,7 +172,7 @@ const en: ResumeCopy = {
         },
     ],
     stats: [
-        { value: "6+", label: "Years shipping production software" },
+        { value: "7+", label: "Years shipping production software" },
         {
             value: "Full stack",
             label: "From the API and data model to the interface",
@@ -185,7 +185,7 @@ const en: ResumeCopy = {
     ],
     languages: [
         { name: "Persian", level: "Native" },
-        { name: "English", level: "Professional" },
+        { name: "English", level: "Professional working proficiency" },
         { name: "Azerbaijani", level: "Conversational" },
     ],
     experiences: [
@@ -245,7 +245,7 @@ const en: ResumeCopy = {
             duration:
                 "Dec 2025 — Apr 2026 · Full-time  ·  Apr 2023 — Nov 2025 · Part-time · Tehran",
             highlights: [
-                "Architected core features for an OpenStack cloud platform and cut feature delivery time by 40% with modular microservices.",
+                "Architected core features for an OpenStack cloud platform using modular microservices to streamline feature delivery.",
                 "Integrated Ceph object storage with S3-compatible APIs for enterprise file management.",
                 "Built a real-time monitoring dashboard in React and Redux across 10+ infrastructure components.",
                 "Designed and deployed 5 microservices, improving scalability and service decoupling.",
@@ -395,8 +395,13 @@ const en: ResumeCopy = {
                 "React",
                 "Next.js",
                 "Vite",
+                "Angular",
+                "Webpack",
+                "Sass/Less",
                 "Redux Toolkit",
                 "Zustand",
+                "Shadcn",
+                "Bootstrap",
                 "Tailwind CSS",
                 "Material UI",
                 "Mantine UI",
@@ -418,6 +423,7 @@ const en: ResumeCopy = {
                 "GraphQL",
                 "Microservices",
                 "WebSocket",
+                "Turborepo",
             ],
         },
         {
@@ -426,6 +432,7 @@ const en: ResumeCopy = {
                 "MySQL",
                 "MongoDB",
                 "PostgreSQL",
+                "Prisma",
                 "Couchbase",
                 "Redis",
                 "TypeORM",
@@ -441,8 +448,9 @@ const en: ResumeCopy = {
                 "CI/CD",
                 "Elasticsearch",
                 "OpenStack",
+                "Apache CloudStack",
                 "Ceph",
-                "S3",
+                "Amazon S3",
                 "ESXi",
                 "pfSense",
                 "Grafana",
@@ -477,8 +485,8 @@ const fa: ResumeCopy = {
     headline:
         "محصول را از مدل داده تا صفحه می‌برم و در محیط واقعی تحویل می‌دهم.",
     about: [
-        "عرفان حسین‌پور هستم، توسعه‌دهنده فول‌استک و ساکن تهران. بیشتر از شش سال است اپلیکیشن وب را از طراحی API و مدل داده تا رابط کاربر و مسیر CI/CD خودم جلو می‌برم.",
-        "الان روی آوااکسپرس کار می‌کنم؛ یک پلتفرم لجستیک. سرویس‌ها با NestJS و Fastify روی PostgreSQL، Mikro-ORM و Redis نوشته شده‌اند و داخل Turborepo، کنار چهار پنل عملیاتی با Next.js، React، Zustand، Material UI و Tailwind قرار دارند. زیرساخت شرکت را با ESXi و pfSense چیدم و لاگ‌ها را در Elasticsearch متمرکز کردم.",
+        "عرفان حسین‌پور هستم، توسعه‌دهنده فول‌استک و ساکن تهران. بیشتر از هفت سال است اپلیکیشن وب را از طراحی API و مدل داده تا رابط کاربر و مسیر CI/CD خودم جلو می‌برم.",
+        "الان توسعه‌دهنده ارشد فول‌استک در رستانو هستم؛ بازنویسی و بازطراحی کیستی، توسعه ورود یکپارچه SSO و سامانه مدیریت منابع انسانی و تصمیم‌های معماری از طراحی API و مدل داده تا استقرار با Docker را پیش می‌برم. پیش از آن رهبر تیم فنی آوااکسپرس، یک پلتفرم لجستیک، بودم. سرویس‌ها با NestJS و Fastify روی PostgreSQL، Mikro-ORM و Redis نوشته شده‌اند و داخل Turborepo، کنار چهار پنل عملیاتی با Next.js، React، Zustand، Material UI و Tailwind قرار دارند. زیرساخت شرکت را با ESXi و pfSense چیدم و لاگ‌ها را در Elasticsearch متمرکز کردم.",
         "قبل از آن در مسیر هوشمند روی ابر OpenStack کار کردم: ذخیره‌سازی Ceph با API سازگار با S3، داشبورد پایش زنده با React و Redux، و پنج میکروسرویس. در فرادید، «کجا» را ساختم؛ وب‌اپ ردیابی GPS با OpenLayers و WebSocket که روزانه بیش از هزار نفر از آن استفاده می‌کنند. معماری فرانت‌اند سه محصول ردیابی هم با من بود. در کاران پلتفرم کاریابی را با بیش از پنجاه‌هزار کاربر ثبت‌نام‌شده نگه داشتم، رزومه‌ساز را از صفر نوشتم و پروژه را از Next.js ۸ به ۱۰ منتقل کردم. در آریانا کامپوننت‌های سامانه آموزش و سایت شرکت را ساختم؛ امتیاز عملکرد Lighthouse بالای ۹۰ بود.",
         "هر روز با JavaScript و TypeScript کار می‌کنم و Claude و Cursor را از مرحله معماری تا نوشتن کد کنار خودم دارم. مهندسی کامپیوتر را در دانشگاه آزاد تهران خوانده‌ام. فارسی زبان مادری‌ام است، کارم را به انگلیسی پیش می‌برم و ترکی آذربایجانی هم حرف می‌زنم.",
     ],
@@ -510,7 +518,7 @@ const fa: ResumeCopy = {
         },
     ],
     stats: [
-        { value: "+۶", label: "سال ساخت نرم‌افزار در محیط واقعی" },
+        { value: "+۷", label: "سال ساخت نرم‌افزار در محیط واقعی" },
         { value: "فول‌استک", label: "از API و مدل داده تا رابط کاربر" },
         { value: "محصول", label: "وب‌اپ، سرویس و ابر در محیط واقعی" },
         { value: "JS / TS", label: "زبان‌هایی که هر روز با آن‌ها می‌نویسم" },
@@ -523,9 +531,9 @@ const fa: ResumeCopy = {
     experiences: [
         {
             company: "رستانو",
-            role: "برنامه نویس ارشد فول استک",
+            role: "توسعه‌دهنده ارشد فول‌استک",
             type: "تمام وقت",
-            duration: "آبان 1405 — الان · تهران",
+            duration: "آبان ۱۴۰۵ — اکنون · تمام‌وقت · تهران",
             highlights: [
                 "رهبری بازنویسی و طراحی مجدد اپلیکیشن Keestee و نوسازی کدبیس با TypeScript، React و Next.js، با هدف بهبود قابلیت نگهداری، عملکرد و تجربه کاربری.",
                 "طراحی و توسعه اپلیکیشن مرکزی ورود یکپارچه (SSO) برای فراهم‌کردن احراز هویت امن و یکپارچه کاربران در سامانه‌های داخلی سازمان.",
@@ -546,9 +554,9 @@ const fa: ResumeCopy = {
         },
         {
             company: "آوااکسپرس",
-            role: "تکنیکال تیم لید",
+            role: "رهبر تیم فنی",
             type: "تمام‌وقت",
-            duration: "خرداد 1405 — آبان 1405 · تهران",
+            duration: "خرداد ۱۴۰۵ — مهر ۱۴۰۵ · تمام‌وقت · تهران",
             highlights: [
                 "پلتفرم لجستیک را روی Turborepo بالا آوردم، با پکیج‌های مشترک بین بک‌اند و فرانت‌اند.",
                 "میکروسرویس‌های NestJS و Fastify را با PostgreSQL، Mikro-ORM و Redis برای کار پرترافیک طراحی کردم.",
@@ -575,9 +583,9 @@ const fa: ResumeCopy = {
             role: "توسعه‌دهنده فول‌استک",
             type: "تمام‌وقت و پاره‌وقت",
             duration:
-                "آذر ۱۴۰۴ تا اردیبهشت ۱۴۰۵، تمام‌وقت · اسفند ۱۴۰۱ تا آبان ۱۴۰۴، پاره‌وقت · تهران",
+                "آذر ۱۴۰۴ تا فروردین ۱۴۰۵، تمام‌وقت · فروردین ۱۴۰۲ تا آبان ۱۴۰۴، پاره‌وقت · تهران",
             highlights: [
-                "قابلیت‌های اصلی پلتفرم ابری مبتنی بر OpenStack را طراحی کردم و با میکروسرویس ماژولار، زمان تحویل قابلیت را حدود ۴۰ درصد کم کردم.",
+                "قابلیت‌های اصلی پلتفرم ابری مبتنی بر OpenStack را با میکروسرویس‌های ماژولار طراحی کردم تا تحویل قابلیت‌ها روان‌تر شود.",
                 "ذخیره‌سازی Ceph را با API سازگار با S3 وصل کردم تا مدیریت فایل برای مشتری سازمانی ممکن شود.",
                 "داشبورد پایش زنده را با React و Redux ساختم؛ دید روی بیش از ده جزء زیرساخت.",
                 "پنج میکروسرویس را طراحی و مستقر کردم تا مقیاس و جداسازی سرویس‌ها بهتر شود.",
